@@ -1,0 +1,27 @@
+Merchant Call Scheduled
+Dear Mei Roy,
+The merchant call for Lakeshore Bookkeeping Inc has been scheduled successfully.
+Please find the call details below.
+Merchant Call Details
+Application ID
+APP-2026-000146
+Business
+Lakeshore Bookkeeping Inc
+Merchant
+Mei Roy
+Date
+16 December 2026
+Time
+12:00 PM
+Merchant Caller Representative
+Underwriter Two
+Meeting Details
+Platform
+Google Meet
+Meeting ID
+urx-tgrs-aav
+Join Meeting
+Copy Meeting Link ⧉
+Please join the meeting at the scheduled time.
+Best regards,
+Green Pointe Capital

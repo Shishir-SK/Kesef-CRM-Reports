@@ -1,0 +1,6 @@
+APP-2026-000473: listing '05d', overview '05d' (API remainingExclusivityDays=5, effectiveDeadline=2026-12-07, reason=ACTIVE_WINDOW)
+APP-2026-000472: listing '02d', overview '02d' (API remainingExclusivityDays=2, effectiveDeadline=2026-12-02, reason=ACTIVE_WINDOW)
+APP-2026-000471: listing '02d', overview '02d' (API remainingExclusivityDays=2, effectiveDeadline=2026-12-02, reason=ACTIVE_WINDOW)
+APP-2026-000459: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=NO_WINDOW)
+APP-2026-000457: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=NO_WINDOW)
+APP-2026-000441: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=NO_WINDOW)
