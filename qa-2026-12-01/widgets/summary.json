@@ -1,1 +1,1 @@
-{"reportName":"Kesef CRM Automation Test","testRuns":[],"statistic":{"failed":7,"broken":0,"skipped":0,"passed":1264,"unknown":0,"total":1271},"time":{"start":1796096757645,"stop":1796125370825,"duration":28613180,"minDuration":0,"maxDuration":440267,"sumDuration":17730267}}
+{"reportName":"Kesef CRM Automation Test","testRuns":[],"statistic":{"failed":5,"broken":0,"skipped":0,"passed":1266,"unknown":0,"total":1271},"time":{"start":1796096757645,"stop":1796126929259,"duration":30171614,"minDuration":0,"maxDuration":440267,"sumDuration":17820667}}
