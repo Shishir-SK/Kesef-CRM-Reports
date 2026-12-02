@@ -1,0 +1,28 @@
+{
+  "request": [
+    {
+      "amount": 500,
+      "date": "2026-12-02",
+      "lenderId": "b4e72fa7-d222-493f-8cc1-84c60b079a29"
+    }
+  ],
+  "status": 200,
+  "response": {
+    "resultInfo": {
+      "codeId": "000001",
+      "code": "SUCCESS",
+      "message": "Success",
+      "status": "S"
+    },
+    "data": [
+      {
+        "id": "00b08554-f73c-4f2f-85d7-08acc7ce76fe",
+        "lenderId": "b4e72fa7-d222-493f-8cc1-84c60b079a29",
+        "lenderName": "Fundifi",
+        "amount": 500.0,
+        "date": "2026-12-02",
+        "notes": null
+      }
+    ]
+  }
+}

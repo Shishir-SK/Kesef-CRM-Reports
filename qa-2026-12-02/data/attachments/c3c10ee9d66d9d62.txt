@@ -1,0 +1,27 @@
+Merchant Call Scheduled
+Dear Leah Mendes,
+The merchant call for Riverside Pharmacy Corp has been scheduled successfully.
+Please find the call details below.
+Merchant Call Details
+Application ID
+GP-000111
+Business
+Riverside Pharmacy Corp
+Merchant
+Leah Mendes
+Date
+10 December 2026
+Time
+10:00 AM
+Merchant Caller Representative
+Underwriter One
+Meeting Details
+Platform
+Google Meet
+Meeting ID
+ygp-rqug-bca
+Join Meeting
+Copy Meeting Link ⧉
+Please join the meeting at the scheduled time.
+Best regards,
+Green Pointe Capital

@@ -1,0 +1,5 @@
+GP-000109: ANALYSIS_IN_PROGRESS status DRAFT LendPathway book dcd2b01e-13e5-4d47-b276-81bf3e4cf500
+  bank-statement-2026-07.pdf: selected True, LendPathway SYNCED 
+  bank-statement-2026-06.pdf: selected True, LendPathway SYNCED 
+  bank-statement-2026-05.pdf: selected False, LendPathway NOT_SYNCED 
+  loan-application.pdf: selected True, LendPathway SYNCED 
