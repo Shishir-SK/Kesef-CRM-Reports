@@ -1,0 +1,31 @@
+Application Rejected — Merchant Call No Show
+Dear Underwriter Four,
+The application for new test has been rejected because the merchant did not attend 3 scheduled merchant calls.
+The application will not proceed further.
+Application Details
+Application ID
+APP-2026-000341
+Business
+new test
+Merchant Name
+new testing
+Merchant Call History
+No.
+Date & Time
+Status
+01
+26 November 2026
+12:00 PM
+No Show
+02
+27 November 2026
+12:00 PM
+No Show
+03
+28 November 2026
+04:00 PM
+No Show
+No further action is required for this application.
+Thank you.
+Best regards,
+Green Pointe Capital

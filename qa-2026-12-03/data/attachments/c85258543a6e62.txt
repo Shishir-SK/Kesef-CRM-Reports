@@ -1,0 +1,22 @@
+Merchant Call Scheduled
+Dear Veronica O,
+The merchant call for Stonebridge Tile & Stone Enterprises Inc has been scheduled successfully.
+Please find the call details below.
+Merchant Call Details
+Application ID
+GPP-00000165
+Business
+Stonebridge Tile & Stone Enterprises Inc
+Merchant
+Zoe Petrov
+Date
+4 December 2026
+Time
+04:00 PM
+Merchant Caller Representative
+Underwriter Three
+If you need to reschedule the call, please use the rescheduling option provided below.
+Reschedule Merchant Call
+The merchant has been notified of the scheduled call. Please ensure the merchant is available at the scheduled time.
+Best regards,
+Green Pointe Capital

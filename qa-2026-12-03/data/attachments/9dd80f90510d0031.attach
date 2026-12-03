@@ -1,0 +1,3 @@
+APP-2026-000421: start ('SUBMISSION', 'ARCHIVED')
+restored -> ('SUBMISSION', 'PARTIAL_SUBMISSION')
+page after Restore: https://kesefcrm.qa.codezyng.com/applications?search=APP-2026-000421
