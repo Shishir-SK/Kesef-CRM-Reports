@@ -1,0 +1,27 @@
+Merchant Call Scheduled
+Dear Test 001,
+The merchant call for Testing Business1 has been scheduled successfully.
+Please find the call details below.
+Merchant Call Details
+Application ID
+GPP-00000213
+Business
+Testing Business1
+Merchant
+Test 001
+Date
+3 December 2026
+Time
+11:30 AM
+Merchant Caller Representative
+Underwriter One
+Meeting Details
+Platform
+Google Meet
+Meeting ID
+vtu-gtfw-avb
+Join Meeting
+Copy Meeting Link ⧉
+Please join the meeting at the scheduled time.
+Best regards,
+Green Pointe Capital

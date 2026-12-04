@@ -1,0 +1,25 @@
+Merchant Call Assigned
+Dear Underwriter One,
+A merchant call has been assigned to you for Testing Business1. Please review the application and complete the call at the scheduled time.
+Call Details
+Application ID
+GPP-00000213
+Business
+Testing Business1
+Merchant
+Test 001
+Date
+3 December 2026
+Time
+11:30 AM
+Meeting Details
+Platform
+Google Meet
+Meeting ID
+vtu-gtfw-avb
+View Application
+Join Meeting
+⧉
+Please join the meeting at the scheduled time.
+Best regards,
+Green Pointe Capital

@@ -1,0 +1,19 @@
+Merchant Call Skipped
+Dear Ekat,
+The merchant call for Prairie Glassworks Inc (application GPP-00000220) has been skipped, so the application moves on without it.
+Please find the details below.
+Merchant Call Details
+Application ID
+GPP-00000220
+Business
+Prairie Glassworks Inc
+Merchant
+Noah Gagnon
+Scheduled Call
+Not scheduled
+Merchant Caller Representative
+{{merchantCallerName}}
+View Application
+No further action is needed for this call.
+Best regards,
+Green Pointe Capital

@@ -1,0 +1,18 @@
+Merchant Call Skipped
+Dear Leah Moreau,
+The merchant call for Oakridge Electrical Enterprises Inc (application GPP-00000241) has been skipped, so the application moves on without it.
+Please find the details below.
+Merchant Call Details
+Application ID
+GPP-00000241
+Business
+Oakridge Electrical Enterprises Inc
+Merchant
+Leah Moreau
+Scheduled Call
+Not scheduled
+Merchant Caller Representative
+{{merchantCallerName}}
+No action is needed from you.
+Best regards,
+Green Pointe Capital
