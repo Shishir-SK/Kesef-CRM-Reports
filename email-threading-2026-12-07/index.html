@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Application-Based Email Threading – QA Verification (2026-12-07)</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:1100px;margin:32px auto;padding:0 20px;color:#1f2328;line-height:1.5}
+h1{font-size:26px;margin-bottom:4px}h2{margin-top:36px;border-bottom:1px solid #d0d7de;padding-bottom:6px}h3{margin-top:24px}
+.meta{color:#57606a}table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #d0d7de;padding:7px 10px;text-align:left;vertical-align:top}th{background:#f6f8fa}
+.pass{color:#1a7f37;font-weight:600}.fail{color:#cf222e;font-weight:600}.warn{color:#9a6700;font-weight:600}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.card{border:1px solid #d0d7de;border-radius:8px;padding:12px 16px;min-width:150px}
+.card b{display:block;font-size:24px}code{background:#f6f8fa;padding:1px 4px;border-radius:4px}
+</style></head><body>
+<h1>Application-Based Email Threading – QA Verification</h1>
+<div class="meta">Environment: QA · Date: 2026-12-07 · Source: QA notification logs (about 12,000 emails, 09:33–16:23 IST) and the notifications@mailzyng.com inbox</div>
+
+<div class="cards">
+<div class="card"><b class="pass">11</b>Pass</div>
+<div class="card"><b class="fail">1</b>Fail (Funding)</div>
+<div class="card"><b class="warn">1</b>Not verified</div>
+<div class="card"><b>7</b>Applications tested</div>
+</div>
+
+<h2>Summary</h2>
+<p>Most of the PRD works on QA. Each application gets its own email thread, and the emails from New File through Offer Accepted, Stipulations, Revise Offer and Merchant Call all go into that thread. One requirement fails: <b>Funding emails are not added to the application thread</b>. One question is open for the product owner. Two points are only partly verified because the main recipient's inbox (shishir@codezyng.com) was not available.</p>
+<p><b>Out of scope:</b> "New Application – Application received". No email is sent at that stage, and this is confirmed as expected.</p>
+
+<h2>Results against the PRD</h2>
+<table><tr><th>PRD requirement</th><th>Result</th><th>Evidence</th></tr>
+<tr><td>One thread per application (4.1)</td><td class="pass">Pass</td><td>Each of the 7 applications has exactly one thread</td></tr>
+<tr><td>Separate applications, separate threads (4.1)</td><td class="pass">Pass</td><td>No two applications share a thread</td></tr>
+<tr><td>New File: Underwriter assigned (4.3)</td><td class="pass">Pass</td><td>In the thread for all 6 applications that reached this stage today</td></tr>
+<tr><td>Offer: New offer (4.3)</td><td class="pass">Pass</td><td>In the thread</td></tr>
+<tr><td>Rebuttal: Rebuttal request (4.3)</td><td class="pass">Pass</td><td>In the thread (GPP-00000364, GPP-00000365)</td></tr>
+<tr><td>Revise Offer: Revised offer emails (4.3)</td><td class="pass">Pass</td><td>In the thread on other QA applications; not tested on the 7 applications</td></tr>
+<tr><td>Offer Accepted, with and without EPD (4.3)</td><td class="pass">Pass</td><td>In the thread (GPP-00000366, GPP-00000367, GPP-00000368, GPP-00000278)</td></tr>
+<tr><td>Stipulations requested (4.3)</td><td class="pass">Pass</td><td>The stipulation list is sent in the Offer Accepted email, which is in the thread</td></tr>
+<tr><td>Stipulations submitted (4.3)</td><td class="pass">Pass</td><td>Requirements Submitted emails (broker and underwriter) are in the thread</td></tr>
+<tr><td>Funding: Funding notification (4.3)</td><td class="fail">Fail</td><td>See finding 1</td></tr>
+<tr><td>Consistent subject "Offer – &lt;Business&gt; – &lt;App No&gt;" (4.2)</td><td class="pass">Pass (one email seen)</td><td>The GPP-00000366 Merchant Call Skipped email arrived with the subject "Offer – Mason Tremblay Kitchen Supply Inc – GPP-00000366"</td></tr>
+<tr><td>Relevant stakeholders in the thread (4.4)</td><td class="pass">Pass</td><td>Broker, brokerage, sales rep, underwriter, ISO manager and merchant all receive emails in the thread</td></tr>
+<tr><td>Emails in chronological order (6)</td><td class="warn">Not verified</td><td>Needs the shishir@codezyng.com inbox</td></tr>
+<tr><td>Existing templates and triggers still work (6)</td><td class="pass">Pass</td><td>Every email in the logs for these applications shows as sent</td></tr>
+</table>
+
+<h2>Applications tested</h2>
+<p>The counts are per recipient, not per email: one email sent to five people counts as five.</p>
+<table><tr><th>Application</th><th>Business</th><th>Emails in thread</th><th>Distinct emails</th><th>Events</th></tr>
+<tr><td>GPP-00000364</td><td>Gagnon &amp; Lindqvist Cleaning Services Enterprises Inc</td><td>17</td><td>5</td><td>Underwriter assigned, new offer, rebuttal request</td></tr>
+<tr><td>GPP-00000365</td><td>Holloway &amp; Kerr Masonry Enterprises Inc</td><td>27</td><td>11</td><td>Underwriter assigned, new offer, rebuttal request, offer accepted (12 sent at 16:23 IST)</td></tr>
+<tr><td>GPP-00000366</td><td>Mason Tremblay Kitchen Supply Inc</td><td>35</td><td>16</td><td>Underwriter assigned, new offer, offer accepted with EPD, EPD terms added, requirements submitted, merchant call skipped</td></tr>
+<tr><td>GPP-00000367</td><td>Sinclair &amp; Kerr Tailoring Corp</td><td>36</td><td>13</td><td>Underwriter assigned, new offer, offer accepted, EPD approval, requirements submitted</td></tr>
+<tr><td>GPP-00000368</td><td>Rafael Lombardi Kitchen Supply Corp</td><td>25</td><td>10</td><td>Underwriter assigned, new offer, offer accepted with EPD, EPD terms added, requirements submitted</td></tr>
+<tr><td>APP-2026-000327</td><td>AA Automation Business R1125G</td><td>12</td><td>6</td><td>Merchant call scheduling, merchant caller assigned, merchant call scheduled</td></tr>
+<tr><td>GPP-00000278</td><td>Anika Tremblay Woodworks Enterprises Inc</td><td>41</td><td>16</td><td>Underwriter assigned, application rejected, new offer, rejection undone, offer accepted</td></tr>
+</table>
+<p>GPP-00000278 already had 19 emails in its thread before 3:15 PM IST. They were sent between 10:06 and 13:44 IST: underwriter assigned, application rejected, new offer and rejection undone. If they went out with the old per-event subjects, Gmail will show them as a separate conversation from the 22 newer ones.</p>
+
+<h2>Findings</h2>
+<h3><span class="fail">1. Defect:</span> Funding email is not added to the application thread</h3>
+<p>None of the 218 "Funded" emails (<code>DEAL_FUNDED</code>) sent on QA today carry the application's thread ID. They belong to the same deals as emails that are threaded, so these emails will not join the application's conversation. The PRD lists Funding in Phase 1, so this fails the acceptance criterion "All emails triggered throughout the origination pipeline are added to the corresponding application thread".</p>
+<h3><span class="warn">2. Question:</span> should approval and NSF alerts be threaded?</h3>
+<p>These emails are about the same application but are sent without the thread ID: Factor Rate, Broker Commission, Underwriting Fee, PAD Fee, Daily/Weekly Term, "Underwriter and Merchant Caller are the same" and NSF. The PRD does not say whether they belong in the application thread. The product owner should decide.</p>
+<p>Related: Deal Deleted and Marked for Clawback are threaded, although the PRD leaves post-funding emails to Phase 2.</p>
+<h3><span class="warn">3. Partly verified:</span> email reply headers</h3>
+<p>The GPP-00000366 email arrived with the new subject but without the reply headers (<code>In-Reply-To</code> and <code>References</code>) that link it to the earlier emails in the thread. Gmail usually groups emails by subject anyway, but Outlook and Apple Mail may not. The developer should confirm whether these headers are meant to be set.</p>
+<h3><span class="warn">4. Partly verified:</span> Staging may not have the subject change yet</h3>
+<p>On 12-07 the notifications inbox also received emails from notifications@greenpointecapital.ca that still use per-event subjects, for example "Offer Accepted", "New Offer - TEst Sk Bizz" and "Revised Offer Accepted". They carry reply headers, but because the subject changes each time, Gmail splits them into separate conversations. We could not confirm whether this sender is Staging or Prod. If it is Staging, the subject change is not deployed there yet.</p>
+<h3>5. Not a threading issue: underwriter emails bounce</h3>
+<p>The underwriter addresses krishnas@codezyng.com (GPP-00000366) and prasaduw@codezyng.com (GPP-00000367) are on the Amazon SES suppression list. Their emails bounced, but the notification log shows them as sent. These underwriters receive none of the thread emails until the addresses are removed from the suppression list.</p>
+
+<h2>Next steps</h2>
+<ol>
+<li>Developer: add the thread ID to the Funding (<code>DEAL_FUNDED</code>) email.</li>
+<li>Product owner: decide whether the approval and NSF alerts belong in the application thread.</li>
+<li>Product owner: update the PRD's example subject to "Offer – &lt;Business&gt; – &lt;App No&gt;" to match what was built.</li>
+<li>Developer: confirm whether reply headers (<code>In-Reply-To</code> and <code>References</code>) should be set on thread emails.</li>
+<li>QA: open GPP-00000366 in shishir@codezyng.com and confirm it is one conversation, in time order, with the same subject on every email.</li>
+<li>QA: confirm which environment sends from notifications@greenpointecapital.ca, and retest Staging once the change is deployed there.</li>
+<li>DevOps: remove krishnas@codezyng.com and prasaduw@codezyng.com from the SES suppression list.</li>
+</ol>
+</body></html>
