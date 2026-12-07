@@ -1,0 +1,25 @@
+Merchant Call Scheduled
+Dear Shishir Sktwo,
+The merchant call for Pinecrest Bakery Inc has been scheduled successfully.
+Please find the call details below.
+Merchant Call Details
+Application ID
+APP-2026-000297
+Business
+Pinecrest Bakery Inc
+Merchant
+Ingrid Sinclair
+Date
+7 December 2026
+Time
+10:00 AM
+Merchant Caller Representative
+Underwriter Three
+If you need to reschedule the call, please use the rescheduling option provided below.
+Reschedule Merchant Call
+The merchant has been notified of the scheduled call. Please ensure the merchant is available at the scheduled time.
+Best regards,
+Green Pointe Capital
+647-499-612
+info@greenpointecapital.ca
+www.greenpointecapital.ca
