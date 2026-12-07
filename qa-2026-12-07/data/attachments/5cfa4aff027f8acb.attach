@@ -1,0 +1,2 @@
+GPP-00000348: ('CONTRACT', 'CONTRACT_SENT') -> reject ('CONTRACT', 'REJECTED_CONTRACT') -> undo (dialog: Contract Ready) -> ('CONTRACT', 'CONTRACT_DRAFT')
+Next step: could not continue: No DocuSign email for envelope 9d0d2e19-0576-8303-8160-36f0bdcf078d reached notifications@mailzyng.com after 2026-12-07 08:44:33.892017+00:00.
