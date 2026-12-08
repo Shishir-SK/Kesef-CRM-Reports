@@ -1,0 +1,21 @@
+Merchant Call Skipped
+Dear Shishir Sktwo,
+The merchant call for Prairie Bistro Inc (application GPP-00000376) has been skipped, so the application moves on without it.
+Please find the details below.
+Merchant Call Details
+Application ID
+GPP-00000376
+Business
+Prairie Bistro Inc
+Merchant
+Zoe Kerr
+Scheduled Call
+Not scheduled
+Merchant Caller Representative
+Not assigned
+No further action is needed for this call.
+Best regards,
+Green Pointe Capital
+647-499-612
+info@greenpointecapital.ca
+www.greenpointecapital.ca

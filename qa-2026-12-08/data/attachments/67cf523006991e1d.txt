@@ -1,0 +1,23 @@
+Merchant Call Skipped
+Dear Underwriter Three,
+The merchant call for Email Threads test (application GPP-00000374) has been skipped, so the application moves on without it.
+Please find the details below.
+Merchant Call Details
+Application ID
+GPP-00000374
+Business
+Email Threads test
+Merchant
+Email Threads test
+Scheduled Call
+7 December 2026 at 04:00 PM
+Merchant Caller Representative
+Underwriter Three
+View Application
+The scheduled meeting has been cancelled.
+You no longer need to attend this call.
+Best regards,
+Green Pointe Capital
+647-499-612
+info@greenpointecapital.ca
+www.greenpointecapital.ca

@@ -1,0 +1,30 @@
+Merchant Call Scheduled
+Dear Email Threads test,
+The merchant call for Email Threads test has been scheduled successfully.
+Please find the call details below.
+Merchant Call Details
+Application ID
+GPP-00000374
+Business
+Email Threads test
+Merchant
+Email Threads test
+Date
+7 December 2026
+Time
+01:00 PM
+Merchant Caller Representative
+Underwriter One
+Meeting Details
+Platform
+Google Meet
+Meeting ID
+osi-qgwp-wpt
+Join Meeting
+Copy Meeting Link ⧉
+Please join the meeting at the scheduled time.
+Best regards,
+Green Pointe Capital
+647-499-612
+info@greenpointecapital.ca
+www.greenpointecapital.ca
