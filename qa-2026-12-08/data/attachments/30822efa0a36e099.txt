@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/bdf1a5de-76ea-40c7-8722-e63936cad95d from GPP-00000425
+BAD Business Name: application='MacLeod & Ibrahim Cleaning Services Ltd' deal='Silver Birch Electrical Inc'
+BAD DBA: application='Meadowvale Masonry EDIT' deal='Bluewater Logistics'
+OK  Industry: application='Automobile Sales' deal='Automobile Sales'
+BAD Merchant Last Name: application='Ibrahim' deal='Campbell'
+BAD Merchant Email: application='notifications+dealeditca5b13@mailzyng.com' deal='notifications@mailzyng.com'
+BAD Owner Last Name: application='Ibrahim' deal='Campbell'
+BAD Owner Email: application='notifications+dealeditca5b13@mailzyng.com' deal='notifications@mailzyng.com'
+OK  Underwriter (id): application='931cc3f2-09f2-4aee-9522-b68ebd293190' deal='931cc3f2-09f2-4aee-9522-b68ebd293190'
+OK  Sales Rep / Broker (id): application='17d7ebc4-6f39-40e0-8910-9f17c0342e30' deal='17d7ebc4-6f39-40e0-8910-9f17c0342e30'
+OK  Brokerage (id): application='ecf27799-32a9-4fe2-afde-f0af3c22cfc3' deal='ecf27799-32a9-4fe2-afde-f0af3c22cfc3'
