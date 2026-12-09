@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/167afdb3-d6b1-4788-b584-d490bdcff180 from GPP-00000487
+BAD Business Name: application='Anika Bouchard Cabinetry Corp' deal='Bayfront Coffee Roasters Corp'
+BAD DBA: application='Riverside Catering EDIT' deal='Silver Birch Florist'
+OK  Industry: application='Automobile Sales' deal='Automobile Sales'
+BAD Merchant Last Name: application='Ouellet' deal='Osei'
+BAD Merchant Email: application='notifications+dealeditee73c5@mailzyng.com' deal='notifications@mailzyng.com'
+BAD Owner Last Name: application='Ouellet' deal='Osei'
+BAD Owner Email: application='notifications+dealeditee73c5@mailzyng.com' deal='notifications@mailzyng.com'
+OK  Underwriter (id): application='931cc3f2-09f2-4aee-9522-b68ebd293190' deal='931cc3f2-09f2-4aee-9522-b68ebd293190'
+OK  Sales Rep / Broker (id): application='17d7ebc4-6f39-40e0-8910-9f17c0342e30' deal='17d7ebc4-6f39-40e0-8910-9f17c0342e30'
+OK  Brokerage (id): application='ecf27799-32a9-4fe2-afde-f0af3c22cfc3' deal='ecf27799-32a9-4fe2-afde-f0af3c22cfc3'

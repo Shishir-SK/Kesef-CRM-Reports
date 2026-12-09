@@ -1,0 +1,5 @@
+End: slider 20000, amount $20,000
+ArrowLeft: slider 19500, amount $19,500
+ArrowLeft: slider 19000, amount $19,000
+ArrowRight: slider 19500, amount $19,500
+End: slider 20000, amount $20,000

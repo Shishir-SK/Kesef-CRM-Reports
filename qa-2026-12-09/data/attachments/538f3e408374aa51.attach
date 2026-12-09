@@ -1,0 +1,2 @@
+GPP-00000342: ('CONTRACT', 'CONTRACT_SENT') -> ('CONTRACT', 'REJECTED_CONTRACT') -> undo -> ('CONTRACT', 'CONTRACT_DRAFT')
+Undo dialog: back to 'Contract Ready'

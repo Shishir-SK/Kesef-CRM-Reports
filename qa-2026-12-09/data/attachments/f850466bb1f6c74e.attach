@@ -1,0 +1,2 @@
+GPP-00000477: ('CONTRACT', 'CONTRACT_SENT') -> reject ('CONTRACT', 'REJECTED_CONTRACT') -> undo (dialog: Contract Ready) -> ('CONTRACT', 'CONTRACT_DRAFT')
+Next step: could not continue: Locator expected to be visible
