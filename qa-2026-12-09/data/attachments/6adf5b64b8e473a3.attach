@@ -1,0 +1,2 @@
+GPP-00000469: ('MERCHANT_CALL', 'CALL_BOOKED') -> ('MERCHANT_CALL', 'REJECTED_MERCHANT_CALL') -> undo -> ('CONTRACT', 'CONTRACT_SIGNED')
+Undo dialog: back to 'Contract Signed'
