@@ -1,0 +1,22 @@
+Merchant Call Skipped
+Dear Diamond E,
+The merchant call for Final email test (application GPP-00000505) has been skipped, so the application moves on without it.
+Please find the details below.
+Merchant Call Details
+Application ID
+GPP-00000505
+Business
+Final email test
+Merchant
+Email group
+Scheduled Call
+Not scheduled
+Merchant Caller Representative
+Not assigned
+View Application
+No further action is needed for this call.
+Best regards,
+Green Pointe Capital
+647-499-612
+info@greenpointecapital.ca
+www.greenpointecapital.ca

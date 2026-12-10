@@ -1,0 +1,22 @@
+Merchant Call Skipped
+Dear Underwriter Two,
+The merchant call for dcecd dcds (application APP-2026-000126) has been skipped, so the application moves on without it.
+Please find the details below.
+Merchant Call Details
+Application ID
+APP-2026-000126
+Business
+dcecd dcds
+Merchant
+cddcsdc dsdsds
+Scheduled Call
+Not scheduled
+Merchant Caller Representative
+Underwriter Two
+View Application
+You no longer need to attend this call.
+Best regards,
+Green Pointe Capital
+647-499-612
+info@greenpointecapital.ca
+www.greenpointecapital.ca
