@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/497c3ad1-356f-4aec-b002-ae718167ae10 from GPP-00000614
+BAD Business Name: application='Sato Eastwood Flooring Ltd' deal='Evergreen Florist Inc'
+BAD DBA: application='Evergreen Pet Care EDIT' deal='Willowdale Masonry'
+OK  Industry: application='Automobile Sales' deal='Automobile Sales'
+BAD Merchant Last Name: application='Patel' deal='Jensen'
+BAD Merchant Email: application='notifications+dealedit3e794d@mailzyng.com' deal='notifications@mailzyng.com'
+BAD Owner Last Name: application='Patel' deal='Jensen'
+BAD Owner Email: application='notifications+dealedit3e794d@mailzyng.com' deal='notifications@mailzyng.com'
+OK  Underwriter (id): application='931cc3f2-09f2-4aee-9522-b68ebd293190' deal='931cc3f2-09f2-4aee-9522-b68ebd293190'
+OK  Sales Rep / Broker (id): application='b0b04d3a-e0ae-4a0f-b293-d461156240ab' deal='b0b04d3a-e0ae-4a0f-b293-d461156240ab'
+OK  Brokerage (id): application='74bf8e99-b52c-4a63-8d1e-fec55edebd03' deal='74bf8e99-b52c-4a63-8d1e-fec55edebd03'

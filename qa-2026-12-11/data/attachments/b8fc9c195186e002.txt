@@ -1,0 +1,4 @@
+dashboard.view = organization
+deal.view = organization
+master_data.view = organization
+payments.view = organization

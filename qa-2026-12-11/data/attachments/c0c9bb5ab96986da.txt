@@ -1,0 +1,2 @@
+Primary owner: Nora Kowalski <notifications@mailzyng.com>
+Merchant Details: {'Merchant Name': 'Nora Kowalski', 'Merchant Email': 'notifications@mailzyng.com'}

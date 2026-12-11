@@ -1,0 +1,30 @@
+Merchant Call Scheduled
+Dear Andre Moreau,
+The merchant call for Redwood Logistics Ltd has been scheduled successfully.
+Please find the call details below.
+Merchant Call Details
+Application ID
+GPP-00000469
+Business
+Redwood Logistics Ltd
+Merchant
+Andre Moreau
+Date
+12 December 2026
+Time
+04:00 PM
+Merchant Caller Representative
+Underwriter Four
+Meeting Details
+Platform
+Google Meet
+Meeting ID
+aus-qsjc-fnu
+Join Meeting
+Copy Meeting Link ⧉
+Please join the meeting at the scheduled time.
+Best regards,
+Green Pointe Capital
+647-499-612
+info@greenpointecapital.ca
+www.greenpointecapital.ca

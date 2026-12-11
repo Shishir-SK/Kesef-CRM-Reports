@@ -1,0 +1,6 @@
+GPP-00000600: listing '06d', overview '06d' (API remainingExclusivityDays=6, effectiveDeadline=2026-12-17, reason=ACTIVE_WINDOW)
+GPP-00000599: listing '06d', overview '-' (API remainingExclusivityDays=6, effectiveDeadline=2026-12-17, reason=ACTIVE_WINDOW); listing re-read '-' (record moved during the test)
+GPP-00000598: listing '06d', overview '06d' (API remainingExclusivityDays=6, effectiveDeadline=2026-12-17, reason=ACTIVE_WINDOW)
+GPP-00000593: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=REJECTED_STATUS)
+GPP-00000591: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=REJECTED_STATUS)
+GPP-00000588: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=REJECTED_STATUS)

@@ -1,0 +1,1 @@
+500 /calculator/api/v1/public/offer-review/270f3259-b647-4d00-906b-527021a4c1a0/revision-accept {"resultInfo":{"codeId":"000004","code":"REQ_FIELD_VALIDATION_ERROR","message":"","status":"F"},"error":"No needs-approval revision pending acceptance for offer 270f3259-b647-4d00-906b-527021a4c1a0"}

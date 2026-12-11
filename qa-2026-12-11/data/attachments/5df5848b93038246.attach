@@ -1,0 +1,21 @@
+{
+  "dealNo": "IP87639",
+  "applicationNumber": "GPP-00000257",
+  "business": "Valleyview Wellness Clinic Ltd",
+  "merchant": {
+    "firstName": "Mia",
+    "lastName": "Ouellet",
+    "email": "notifications@mailzyng.com",
+    "phone": "4160801189",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2027-12-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": {
+    "eligible": false,
+    "totalAdvance": 28000.0,
+    "totalPaid": 3819.0,
+    "percentagePaid": 13.64
+  }
+}

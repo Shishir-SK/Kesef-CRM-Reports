@@ -1,0 +1,16 @@
+{
+  "dealNo": "EP80507",
+  "applicationNumber": "GP-000091",
+  "business": "Orchard Upholstery Inc",
+  "merchant": {
+    "firstName": "Mia",
+    "lastName": "Ouellet",
+    "email": "notifications@mailzyng.com",
+    "phone": "4160801189",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2027-12-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": null
+}

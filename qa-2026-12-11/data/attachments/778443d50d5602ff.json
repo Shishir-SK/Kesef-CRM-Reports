@@ -1,0 +1,28 @@
+{
+  "request": [
+    {
+      "amount": 500,
+      "date": "2026-12-11",
+      "lenderId": "03a86c29-6ee1-4dc2-81bb-92b045d1be71"
+    }
+  ],
+  "status": 200,
+  "response": {
+    "resultInfo": {
+      "codeId": "000001",
+      "code": "SUCCESS",
+      "message": "Success",
+      "status": "S"
+    },
+    "data": [
+      {
+        "id": "e1e72f9d-263a-4d84-8128-325139bd9095",
+        "lenderId": "03a86c29-6ee1-4dc2-81bb-92b045d1be71",
+        "lenderName": "Fundify",
+        "amount": 500.0,
+        "date": "2026-12-11",
+        "notes": null
+      }
+    ]
+  }
+}

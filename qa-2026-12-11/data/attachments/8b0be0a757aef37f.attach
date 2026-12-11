@@ -1,0 +1,21 @@
+{
+  "dealNo": "JCFFA53",
+  "applicationNumber": "GPP-00000570",
+  "business": "Upland Machining Inc",
+  "merchant": {
+    "firstName": "Harper",
+    "lastName": "Haddad",
+    "email": "notifications@mailzyng.com",
+    "phone": "4161383945",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2027-12-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": {
+    "eligible": false,
+    "totalAdvance": 43025.0,
+    "totalPaid": 7840.0,
+    "percentagePaid": 18.22
+  }
+}

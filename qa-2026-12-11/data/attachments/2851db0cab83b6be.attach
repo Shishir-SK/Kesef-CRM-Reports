@@ -1,0 +1,101 @@
+{
+  "id": "3dce73ac-89cf-4f75-84db-c9ae2d2d823c",
+  "offerId": "df3d57cf-2f84-4351-93bb-dd5b3354f112",
+  "businessId": "c3c7efe3-a083-4ace-9d45-262126a226b7",
+  "type": "OFFER_MADE",
+  "status": "offer made",
+  "estimateType": "RANGE",
+  "sequenceNo": 1,
+  "sourceRebuttalRequestId": null,
+  "sourceCounterOfferId": null,
+  "offerAmount": 33748.0,
+  "minAmount": 0.0,
+  "maxAmount": 86805.56,
+  "minApprovedAmount": 3732.0,
+  "maxApprovedAmount": 33748.0,
+  "buyRate": 1.36,
+  "factorRate": 1.44,
+  "paybackAmount": 48597.12,
+  "paymentAmount": 441.79,
+  "minPaymentAmount": 48.86,
+  "maxPaymentAmount": 441.79,
+  "diCeiling": 9.72,
+  "minDiCeiling": null,
+  "maxDiCeiling": null,
+  "term": 110,
+  "paymentFrequency": "Daily",
+  "isDaily": true,
+  "paymentDay": null,
+  "commissionAmount": 0.0,
+  "spread": 0.0,
+  "originalFundingAmount": null,
+  "requestedFundingAmount": null,
+  "requiresApproval": null,
+  "approvalReason": null,
+  "position": "1st Position",
+  "notes": null,
+  "underwritingDetails": {
+    "merchantSnapshot": {
+      "averageMonthlySales": 63140.33,
+      "adjustedSales": 100000.0,
+      "currentMonthlyDebt": 9719.38,
+      "currentDti": 9.72,
+      "grade": "B+",
+      "maximumDtiAllowed": 25.0
+    },
+    "riskAssessment": {
+      "negativeDays": 0,
+      "nsfCount": 0,
+      "rtnCount": 0
+    }
+  },
+  "fees": [
+    {
+      "id": "d84bb2ec-663c-4619-a370-1a4f5bbd2c2e",
+      "feeName": "PAD Fee",
+      "type": "FIXED",
+      "inputValue": 100.0,
+      "calculatedAmount": 100.0,
+      "minCalculatedAmount": 100.0,
+      "maxCalculatedAmount": 100.0,
+      "note": null,
+      "isDefault": true,
+      "sortOrder": 0
+    },
+    {
+      "id": "54fbfedc-8b85-4218-ae78-7c724ae72377",
+      "feeName": "UW Fee",
+      "type": "PERCENTAGE",
+      "inputValue": 5.0,
+      "calculatedAmount": 1687.4,
+      "minCalculatedAmount": 186.6,
+      "maxCalculatedAmount": 1687.4,
+      "note": null,
+      "isDefault": true,
+      "sortOrder": 1
+    }
+  ],
+  "competitors": [
+    {
+      "id": "2c98e360-d0b6-446c-837b-f841d00505d5",
+      "mcaId": "131c12ca-a935-4800-a52f-db0d28f42b5c",
+      "competitorName": "KM Offer",
+      "customName": null,
+      "status": null,
+      "daily": 441.79,
+      "weekly": null,
+      "biWeekly": null,
+      "monthly": null,
+      "kmOfferDaily": null,
+      "kmOfferWeekly": null,
+      "kmOfferBiWeekly": null,
+      "kmOfferMonthly": null,
+      "includeInCalculation": true,
+      "sortOrder": 0
+    }
+  ],
+  "buyouts": [],
+  "epdStatus": null,
+  "epdSchedule": [],
+  "createdAt": "2026-12-11T00:03:48.307883-05:00"
+}
