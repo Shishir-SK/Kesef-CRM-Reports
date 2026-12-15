@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/91524bbf-a834-43bc-8b24-073425993b6c from GPP-00000773
+BAD Business Name: application='Lombardi & Roy Cabinetry Ltd' deal='Fairview Pool & Spa Corp'
+BAD DBA: application='Prairie Bakery EDIT' deal='Highland Glassworks'
+OK  Industry: application='Automobile Sales' deal='Automobile Sales'
+BAD Merchant Last Name: application='Roy' deal='Gagne'
+BAD Merchant Email: application='notifications+dealedit16412a@mailzyng.com' deal='notifications@mailzyng.com'
+BAD Owner Last Name: application='Roy' deal='Gagne'
+BAD Owner Email: application='notifications+dealedit16412a@mailzyng.com' deal='notifications@mailzyng.com'
+OK  Underwriter (id): application='931cc3f2-09f2-4aee-9522-b68ebd293190' deal='931cc3f2-09f2-4aee-9522-b68ebd293190'
+OK  Sales Rep / Broker (id): application='b0b04d3a-e0ae-4a0f-b293-d461156240ab' deal='b0b04d3a-e0ae-4a0f-b293-d461156240ab'
+OK  Brokerage (id): application='74bf8e99-b52c-4a63-8d1e-fec55edebd03' deal='74bf8e99-b52c-4a63-8d1e-fec55edebd03'
