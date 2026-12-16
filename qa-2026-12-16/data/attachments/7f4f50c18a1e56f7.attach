@@ -1,0 +1,3 @@
+sliders=[Decimal('0'), Decimal('102497')]
+blocks={'Min Offer Amount': {'Gross Funding': Decimal('0'), 'PAD Fee': Decimal('-100'), 'UW Fee': Decimal('-0'), 'Buyout (Northgate Funding ACD9)': Decimal('-500'), 'Net Funding': Decimal('-600')}, 'Max Offer Amount': {'Gross Funding': Decimal('102497'), 'PAD Fee': Decimal('-100'), 'UW Fee': Decimal('-5125'), 'Buyout (Northgate Funding ACD9)': Decimal('-500'), 'Net Funding': Decimal('96772')}}
+payments={'Min Payment Amount': '$0', 'Max Payment Amount': '$1,342'}

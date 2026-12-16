@@ -1,0 +1,16 @@
+{
+  "dealNo": "NP87655",
+  "applicationNumber": "GPP-00000576",
+  "business": "legalbusname2",
+  "merchant": {
+    "firstName": "Harper",
+    "lastName": "Osei",
+    "email": "notifications@mailzyng.com",
+    "phone": "4162013236",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2027-12-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": null
+}

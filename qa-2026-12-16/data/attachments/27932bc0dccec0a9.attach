@@ -1,0 +1,21 @@
+{
+  "dealNo": "LP8C770",
+  "applicationNumber": "GPP-00000478",
+  "business": "Parkside Coffee Roasters Inc",
+  "merchant": {
+    "firstName": "Harper",
+    "lastName": "Osei",
+    "email": "notifications@mailzyng.com",
+    "phone": "4162013236",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2027-12-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": {
+    "eligible": false,
+    "totalAdvance": 28000.0,
+    "totalPaid": 0.0,
+    "percentagePaid": 0.0
+  }
+}
