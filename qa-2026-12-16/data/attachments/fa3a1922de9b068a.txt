@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/8854e2ac-557a-4056-8c49-d84bbbce8eaf from GPP-00000844
+BAD Business Name: application='Anika Petrov Home Care Ltd' deal='Highland Pharmacy Ltd'
+BAD DBA: application='Driftwood Coffee Roasters EDIT' deal='Northgate Furniture'
+OK  Industry: application='Automobile Sales' deal='Automobile Sales'
+BAD Merchant Last Name: application='Gill' deal='Petrov'
+BAD Merchant Email: application='notifications+dealedit3aa32c@mailzyng.com' deal='notifications@mailzyng.com'
+BAD Owner Last Name: application='Gill' deal='Petrov'
+BAD Owner Email: application='notifications+dealedit3aa32c@mailzyng.com' deal='notifications@mailzyng.com'
+OK  Underwriter (id): application='931cc3f2-09f2-4aee-9522-b68ebd293190' deal='931cc3f2-09f2-4aee-9522-b68ebd293190'
+OK  Sales Rep / Broker (id): application='4594bbee-10c7-46ef-8c1c-37a00573201d' deal='4594bbee-10c7-46ef-8c1c-37a00573201d'
+OK  Brokerage (id): application='f9460f84-3180-421b-ad31-a5c51cc4537f' deal='f9460f84-3180-421b-ad31-a5c51cc4537f'
