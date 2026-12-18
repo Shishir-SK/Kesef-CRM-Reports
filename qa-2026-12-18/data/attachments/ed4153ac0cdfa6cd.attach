@@ -1,0 +1,21 @@
+{
+  "dealNo": "AL5D992",
+  "applicationNumber": "GPP-00000836",
+  "business": "Millbrook Machining Enterprises Inc",
+  "merchant": {
+    "firstName": "Zoe",
+    "lastName": "Dubois",
+    "email": "notifications@mailzyng.com",
+    "phone": "4164944744",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2027-12-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": {
+    "eligible": false,
+    "totalAdvance": 28000.0,
+    "totalPaid": 0.0,
+    "percentagePaid": 0.0
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "request": [
+    {
+      "amount": 500,
+      "date": "2026-12-18",
+      "lenderId": "03a86c29-6ee1-4dc2-81bb-92b045d1be71"
+    }
+  ],
+  "status": 200,
+  "response": {
+    "resultInfo": {
+      "codeId": "000001",
+      "code": "SUCCESS",
+      "message": "Success",
+      "status": "S"
+    },
+    "data": [
+      {
+        "id": "c61cb448-b6f1-4670-990c-55cf97d51c6b",
+        "lenderId": "03a86c29-6ee1-4dc2-81bb-92b045d1be71",
+        "lenderName": "Fundify",
+        "amount": 500.0,
+        "date": "2026-12-18",
+        "notes": null
+      }
+    ],
+    "warning": {
+      "codeId": "006003",
+      "code": "BUYOUT_LENDER_NOT_IN_COMPETITORS",
+      "message": "Buyout lender not present in current debt obligations: Fundify",
+      "status": "W"
+    }
+  }
+}
