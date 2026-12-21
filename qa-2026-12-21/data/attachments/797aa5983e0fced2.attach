@@ -1,0 +1,30 @@
+RANGE_OFFER_EMAIL
+https://kesefcrm.qa.codezyng.com/public/offer-review?offerId=142bd915-e905-4203-b61d-fdc185b82b93&token=7ADPprRSUIWi7dV_nKElIJ_rDEWcl0iJqHIkF8k_sXI
+
+Kesef
+96
+block below is progressive
+enhancement only. Content building blocks are documented in docs/email-shell-dark.md.
+Slots: the content placeholder and the footer placeholder (HTML comments) further down. -->
+html, body { margin:0 !important; padding:0 !important; background-color:#0b0c0f !important; }
+img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }
+table { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+a { color:#89a78a; }
+@media only screen and (max-width: 600px) {
+.em-container { width:100% !important; max-width:100% !important; }
+.em-outer-pad { padding:16px 12px !important; }
+.em-pad { padding-left:20px !important; padding-right:20px !important; }
+.em-label { width:40% !important; word-break:break-word; overflow-wrap:anywhere; }
+.em-value { word-break:break-word; overflow-wrap:anywhere; }
+}
+New Offer
+Hi,
+Please review the offer below for Aisha Sato Logistics Inc. This is a soft offer and is subject to final approval.
+Click on the button to view the offer
+View Offer
+Thank you.
+Best regards,
+Green Pointe Capital
+647-499-612
+i***@greenpointecapital.ca
+www.greenpointecapital.ca

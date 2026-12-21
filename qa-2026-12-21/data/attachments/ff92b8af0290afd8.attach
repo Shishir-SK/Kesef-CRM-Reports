@@ -1,0 +1,31 @@
+COUNTER_OFFER_EMAIL
+https://kesefcrm.qa.codezyng.com/public/offer-review?offerId=9a150945-de34-444f-a483-29ee83bd325a&token=scSB9PwR_upIQgNN9JNExEutQ6iVcY-eeUbppE_4LdI&sourceType=COUNTER_OFFER&sourceId=bcf74b03-608a-4e7c-a3f0-24235d7194d5
+
+Kesef
+96
+block below is progressive
+enhancement only. Content building blocks are documented in docs/email-shell-dark.md.
+Slots: the content placeholder and the footer placeholder (HTML comments) further down. -->
+html, body { margin:0 !important; padding:0 !important; background-color:#0b0c0f !important; }
+img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }
+table { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+a { color:#89a78a; }
+@media only screen and (max-width: 600px) {
+.em-container { width:100% !important; max-width:100% !important; }
+.em-outer-pad { padding:16px 12px !important; }
+.em-pad { padding-left:20px !important; padding-right:20px !important; }
+.em-label { width:40% !important; word-break:break-word; overflow-wrap:anywhere; }
+.em-value { word-break:break-word; overflow-wrap:anywhere; }
+}
+New Counter Offer
+Hi,
+Please review the counter offer below for Ashford & Patel Roofing Inc.
+This is a soft offer and is subject to final approval.
+Click on the button to view the offer
+View Offer
+Thank you.
+Best regards,
+Green Pointe Capital
+647-499-612
+i***@greenpointecapital.ca
+www.greenpointecapital.ca

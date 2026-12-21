@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/b0674c84-d96f-48bc-9f8f-e709a09431f6 from GPP-00001000
+BAD Business Name: application='Osei & Hughes Hair Studio Inc' deal='Juniper Pool & Spa Corp'
+OK  DBA: application='Summit Pool & Spa EDIT' deal='Summit Pool & Spa EDIT'
+OK  Industry: application='Automobile Sales' deal='Automobile Sales'
+BAD Merchant Last Name: application='Hughes' deal='Haddad'
+BAD Merchant Email: application='n***@mailzyng.com' deal='n***@mailzyng.com'
+BAD Owner Last Name: application='Hughes' deal='Haddad'
+BAD Owner Email: application='n***@mailzyng.com' deal='n***@mailzyng.com'
+OK  Underwriter (id): application='78b4963e-bf62-4e2d-8b5d-7c16a46a5bd0' deal='78b4963e-bf62-4e2d-8b5d-7c16a46a5bd0'
+OK  Sales Rep / Broker (id): application='4594bbee-10c7-46ef-8c1c-37a00573201d' deal='4594bbee-10c7-46ef-8c1c-37a00573201d'
+OK  Brokerage (id): application='f9460f84-3180-421b-ad31-a5c51cc4537f' deal='f9460f84-3180-421b-ad31-a5c51cc4537f'

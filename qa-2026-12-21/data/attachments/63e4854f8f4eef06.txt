@@ -1,0 +1,1 @@
+{"offerId":"dee7996e-8edd-4fee-a4f3-0f8b78bdab33","type":"RANGE","expiresOn":"2026-12-29"}
