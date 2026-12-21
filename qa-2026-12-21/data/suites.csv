@@ -411,19 +411,19 @@ Steps:
 2. Status offers New Application and the three Rejected statuses.
 3. Observe the resulting state.
 Expected: The invalid or unauthorized action is rejected and no unintended state change is made.","22341","Status offers New Application and the three Rejected statuses","tests.e2e.application","2026-12-21","passed","2026-12-21","TestAddApplicationStatus","test_add_application_status","",""
-"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['qa.user@example.test'], raw='Broker: qa.user@example.testBroker'.
+"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['q***@example.test'], raw='Broker: q***@example.testBroker'.
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/notifications/test_notification_portal_page.py.
-3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""qa.user@example.test""], ""raw"": ""Broker: qa.user@example.testBroker""}
+3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""q***@example.test""], ""raw"": ""Broker: q***@example.testBroker""}
 4. Execute `test_recipient_extraction_handles_case_multiple_addresses_and_badges` exactly as defined in tests/unit/notifications/test_notification_portal_page.py:19.
 5. Evaluate the deterministic assertion(s): `NotificationPortalPage._extract_email_addresses(raw) == expected`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Recipient extraction handles case multiple addresses and badges.
-2. The outcome applies specifically to the recorded partition: {""expected"": [""qa.user@example.test""], ""raw"": ""Broker: qa.user@example.testBroker""}
+2. The outcome applies specifically to the recorded partition: {""expected"": [""q***@example.test""], ""raw"": ""Broker: q***@example.testBroker""}
 3. The authoritative deterministic expression(s) evaluate as encoded: `NotificationPortalPage._extract_email_addresses(raw) == expected`.
-4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[Broker: qa.user@example.testBroker-expected4]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
+4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[Broker: q***@example.testBroker-expected4]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
 "Objective: Dev Delivery and Templates pages are accessible by direct URL after login.
 Preconditions: Open Notification portal dev env with the configured test data.
 Steps:
@@ -694,13 +694,13 @@ Steps:
 2. Primary navigation opens the Permission Sets route and preserves its page identity.
 3. Observe the resulting state.
 Expected: Click each discovered nav link and verify route plus page content.","12438","Primary navigation opens the Permission Sets route and preserves its page identity","tests.e2e.auth","2026-12-21","passed","2026-12-21","TestLogin","test_login","",""
-"Objective: Mailbox header matching requires an exact address (DocuSign <sign@docusign.net>-sign@docusign.net-True).
+"Objective: Mailbox header matching requires an exact address (DocuSign <s***@docusign.net>-s***@docusign.net-True).
 Preconditions: Unit fixture or synthetic page state is available; no live-system mutation is performed.
 Steps:
 1. Arrange the stated fixture or page state.
 2. Invoke the named page-object or validation contract.
 3. Verify the assertion result and diagnostic.
-Expected: The mailbox header matching requires an exact address (docusign <sign@docusign.net>-sign@docusign.net-true) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[DocuSign <sign@docusign.net>-sign@docusign.net-True]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
+Expected: The mailbox header matching requires an exact address (docusign <s***@docusign.net>-s***@docusign.net-true) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[DocuSign <s***@docusign.net>-s***@docusign.net-True]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
 "1. Sign in and open Deals.
 2. Enter a long Unicode search value.
 3. Wait for the search response to settle.
@@ -1002,10 +1002,10 @@ Steps:
 2. Import the production-support rule or page-object contract exercised by tests/unit/admin/test_admin_cleanup.py.
 3. Create only the isolated fixture/state encoded in the authoritative test definition; do not substitute customer data.
 4. Invoke `_registered_dependency_cleanup.cleanup` with the recorded partition and capture its return value or raised error.
-5. Evaluate the deterministic assertion(s): `events == ['team:goto', 'team:remove-member:QA Team Safe:QA User Safe:qa.user.safe@kesef.com', 'team:delete:QA Team Safe', 'user:goto', 'user:delete:QA User Safe:qa.user.safe@kesef.com', 'permission:goto', 'permission:activate:QA Permission Safe', 'role:goto', 'role:deactivate:QA Role Safe', 'role:search:QA Role Safe', 'role:users:QA Role Safe:0', 'role:delete:QA Role Safe', 'permission:goto', 'permission:deactivate:QA Permission Safe', 'permission:delete:QA Permission Safe']`.
+5. Evaluate the deterministic assertion(s): `events == ['team:goto', 'team:remove-member:QA Team Safe:QA User Safe:q***@kesef.com', 'team:delete:QA Team Safe', 'user:goto', 'user:delete:QA User Safe:q***@kesef.com', 'permission:goto', 'permission:activate:QA Permission Safe', 'role:goto', 'role:deactivate:QA Role Safe', 'role:search:QA Role Safe', 'role:users:QA Role Safe:0', 'role:delete:QA Role Safe', 'permission:goto', 'permission:deactivate:QA Permission Safe', 'permission:delete:QA Permission Safe']`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Admin cleanup executes the full dependency order.
-2. The authoritative deterministic expression(s) evaluate as encoded: `events == ['team:goto', 'team:remove-member:QA Team Safe:QA User Safe:qa.user.safe@kesef.com', 'team:delete:QA Team Safe', 'user:goto', 'user:delete:QA User Safe:qa.user.safe@kesef.com', 'permission:goto', 'permission:activate:QA Permission Safe', 'role:goto', 'role:deactivate:QA Role Safe', 'role:search:QA Role Safe', 'role:users:QA Role Safe:0', 'role:delete:QA Role Safe', 'permission:goto', 'permission:deactivate:QA Permission Safe', 'permission:delete:QA Permission Safe']`.
+2. The authoritative deterministic expression(s) evaluate as encoded: `events == ['team:goto', 'team:remove-member:QA Team Safe:QA User Safe:q***@kesef.com', 'team:delete:QA Team Safe', 'user:goto', 'user:delete:QA User Safe:q***@kesef.com', 'permission:goto', 'permission:activate:QA Permission Safe', 'role:goto', 'role:deactivate:QA Role Safe', 'role:search:QA Role Safe', 'role:users:QA Role Safe:0', 'role:delete:QA Role Safe', 'permission:goto', 'permission:deactivate:QA Permission Safe', 'permission:delete:QA Permission Safe']`.
 3. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_admin_cleanup_executes_the_full_dependency_order","tests.unit.admin","2026-12-21","passed","2026-12-21","","test_admin_cleanup","",""
 "Objective: New user receives a welcome email containing their name.
 Preconditions: Open User lifecycle emails with the configured test data.
@@ -1084,13 +1084,13 @@ Expected: 1. Observable scenario outcome: Invalid docusign signer orders are rej
 2. The outcome applies specifically to the recorded partition: {""error"": ""Signer order"", ""roles"": [""Underwriter"", ""Primary Owner"", ""Guarantor"", ""Additional Owner""]}
 3. The authoritative deterministic expression(s) evaluate as encoded: `pytest.raises(ValueError, match=error)`.
 4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_invalid_docusign_signer_orders_are_rejected[roles5-Signer order]","tests.unit.contract","2026-12-21","passed","2026-12-21","","test_contract_rules","",""
-"Objective: Non exact qa target is rejected — parameter https://user@kesefcrm.qa.codezyng.com.
+"Objective: Non exact qa target is rejected — parameter https://u***@kesefcrm.qa.codezyng.com.
 Preconditions: Configured test credentials and the fixture data defined by the test are available.
 Steps:
 1. Open the Test Architecture flow covered by the test.
 2. Execute the actions and inputs described by “Non exact qa target is rejected”.
 3. Verify the user-visible result and assertions in the executable test.
-Expected: The application shows the outcome described by “Non exact qa target is rejected”; any mismatch is reported as a test failure.","2","test_non_exact_qa_target_is_rejected[https://user@kesefcrm.qa.codezyng.com]","tests.unit.application","2026-12-21","passed","2026-12-21","","test_environment_guard","",""
+Expected: The application shows the outcome described by “Non exact qa target is rejected”; any mismatch is reported as a test failure.","2","test_non_exact_qa_target_is_rejected[https://u***@kesefcrm.qa.codezyng.com]","tests.unit.application","2026-12-21","passed","2026-12-21","","test_environment_guard","",""
 "Objective: Notification template catalog preserves expected variant counts.
 Preconditions: Open Notification Control Panel with the configured test data.
 Steps:
@@ -1205,19 +1205,19 @@ Steps:
 2. Rapid Add Application clicks open exactly one intake dialog.
 3. Observe the resulting state.
 Expected: The requested change is saved and the resulting state is visible to the user.","6969","Rapid Add Application clicks open exactly one intake dialog","tests.e2e.application","2026-12-21","passed","2026-12-21","TestApplicationIntake","test_application_intake","",""
-"Objective: Missing credentials are rejected — data partition: email='qa@example.test', password=''.
+"Objective: Missing credentials are rejected — data partition: email='q***@example.test', password=''.
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/application/test_environment_guard.py.
-3. Apply the exact parameter partition recorded in Test Data: {""email"": ""qa@example.test"", ""password"": """"}
+3. Apply the exact parameter partition recorded in Test Data: {""email"": ""q***@example.test"", ""password"": """"}
 4. Execute `test_missing_credentials_are_rejected` exactly as defined in tests/unit/application/test_environment_guard.py:67.
 5. Evaluate the deterministic assertion(s): `any(('must both be configured' in problem for problem in dev_preflight_problems(**config)))`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Missing credentials are rejected.
-2. The outcome applies specifically to the recorded partition: {""email"": ""qa@example.test"", ""password"": """"}
+2. The outcome applies specifically to the recorded partition: {""email"": ""q***@example.test"", ""password"": """"}
 3. The authoritative deterministic expression(s) evaluate as encoded: `any(('must both be configured' in problem for problem in dev_preflight_problems(**config)))`.
-4. No unintended record, state transition, notification, or cross-test data residue is produced.","4","test_missing_credentials_are_rejected[qa@example.test-]","tests.unit.application","2026-12-21","passed","2026-12-21","","test_environment_guard","",""
+4. No unintended record, state transition, notification, or cross-test data residue is produced.","4","test_missing_credentials_are_rejected[q***@example.test-]","tests.unit.application","2026-12-21","passed","2026-12-21","","test_environment_guard","",""
 "Objective: Zero adjusted average monthly sales shows validation error.
 Preconditions: Open Calculator with the configured test data.
 Steps:
@@ -2485,13 +2485,13 @@ Steps:
 2. Kesef backend is rejected by notification scope guard.
 3. Observe the resulting state.
 Expected: The invalid or unauthorized action is rejected and no unintended state change is made.","2970","test_kesef_backend_is_rejected_by_notification_scope_guard","tests.e2e.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal","",""
-"Objective: Mailbox header matching requires an exact address (-sign@docusign.net-False).
+"Objective: Mailbox header matching requires an exact address (-s***@docusign.net-False).
 Preconditions: Unit fixture or synthetic page state is available; no live-system mutation is performed.
 Steps:
 1. Arrange the stated fixture or page state.
 2. Invoke the named page-object or validation contract.
 3. Verify the assertion result and diagnostic.
-Expected: The mailbox header matching requires an exact address (-sign@docusign.net-false) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[-sign@docusign.net-False]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
+Expected: The mailbox header matching requires an exact address (-s***@docusign.net-false) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[-s***@docusign.net-False]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
 "Objective: Invalid docusign signer orders are rejected — data partition: error='At least one', roles=[].
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
@@ -4091,18 +4091,18 @@ Steps:
 2. Inspect the fake Dev portal call.
 3. Verify producer event recipient body matcher and allowlist mode.
 Expected: The client requests REPORTEE_ACCOUNT_DELETED from CRM Backend through the Dev delivery method with a deletion matcher and explicit recipient.","0","test_crm_backend_email_trigger_uses_dev_delivery_contract[wait_for_reportee_account_deleted_email]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_notification_portal_client_contract","",""
-"Objective: Admin cleanup refuses non automation owned targets — data partition: target=""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='QA User A', email='employee@kesef.com')"".
+"Objective: Admin cleanup refuses non automation owned targets — data partition: target=""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='QA User A', email='e***@kesef.com')"".
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/admin/test_admin_cleanup.py.
-3. Apply the exact parameter partition recorded in Test Data: {""target"": ""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='QA User A', email='employee@kesef.com')""}
+3. Apply the exact parameter partition recorded in Test Data: {""target"": ""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='QA User A', email='e***@kesef.com')""}
 4. Execute `test_admin_cleanup_refuses_non_automation_owned_targets` exactly as defined in tests/unit/admin/test_admin_cleanup.py:35.
 5. Evaluate the encoded observable UI/service checks: `assert_automation_owned_target`.
 6. Evaluate the deterministic assertion(s): `pytest.raises(AssertionError, match='Refusing to clean')`.
 7. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Admin cleanup refuses non automation owned targets.
-2. The outcome applies specifically to the recorded partition: {""target"": ""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='QA User A', email='employee@kesef.com')""}
+2. The outcome applies specifically to the recorded partition: {""target"": ""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='QA User A', email='e***@kesef.com')""}
 3. The encoded UI/service checks pass: Automation owned target.
 4. The authoritative deterministic expression(s) evaluate as encoded: `pytest.raises(AssertionError, match='Refusing to clean')`.
 5. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_admin_cleanup_refuses_non_automation_owned_targets[target3]","tests.unit.admin","2026-12-21","passed","2026-12-21","","test_admin_cleanup","",""
@@ -4919,10 +4919,10 @@ Steps:
 2. Import the production-support rule or page-object contract exercised by tests/unit/notifications/test_notification_portal_page.py.
 3. Create only the isolated fixture/state encoded in the authoritative test definition; do not substitute customer data.
 4. Execute `test_recipient_extraction_ignores_an_adjacent_role_badge` exactly as defined in tests/unit/notifications/test_notification_portal_page.py:13.
-5. Evaluate the deterministic assertion(s): `NotificationPortalPage._extract_email_addresses('aditi@codezyng.comISO Manager') == {'aditi@codezyng.com'}`.
+5. Evaluate the deterministic assertion(s): `NotificationPortalPage._extract_email_addresses('a***@codezyng.comISO Manager') == {'a***@codezyng.com'}`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Recipient extraction ignores an adjacent role badge.
-2. The authoritative deterministic expression(s) evaluate as encoded: `NotificationPortalPage._extract_email_addresses('aditi@codezyng.comISO Manager') == {'aditi@codezyng.com'}`.
+2. The authoritative deterministic expression(s) evaluate as encoded: `NotificationPortalPage._extract_email_addresses('a***@codezyng.comISO Manager') == {'a***@codezyng.com'}`.
 3. No unintended record, state transition, notification, or cross-test data residue is produced.","1","test_recipient_extraction_ignores_an_adjacent_role_badge","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
 "Objective: Ownership total preserves decimal precision — data partition: expected=""Decimal('100.00')"", percentages=[33.33, 33.33, 33.34].
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
@@ -6440,7 +6440,7 @@ Expected: 1. Observable scenario outcome: Numeric input normalization.
 Preconditions: The Gmail client parser test fixture provides a message whose recipient is a look-alike domain; no live mailbox access is required.
 Steps:
 1. Build the controlled Gmail message fixture with the look-alike recipient.
-2. Call wait_for_email with the expected notifications@mailzyng.com recipient.
+2. Call wait_for_email with the expected n***@mailzyng.com recipient.
 3. Observe the returned message.
 Expected: The look-alike recipient is rejected and no message is returned; recipient matching never accepts a domain or address substring.","0","test_recipient_filter_requires_a_complete_mailbox_address","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
 "Objective: APPLICATION_UNDERWRITER_ASSIGNED template is present and enabled.
@@ -6650,19 +6650,19 @@ Steps:
 2. Invoke the exact page-object or rule contract.
 3. Verify the observable result.
 Expected: Notification waiter routes exact event producer and recipient [requirements-confirmation] is accepted or rejected according to the discovered contract.","0","test_notification_waiter_routes_exact_event_producer_and_recipient[requirements-confirmation]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_notification_client_event_matrix","",""
-"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['second@example.ca', 'first@example.com'], raw='first@example.com, second@example.ca'.
+"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['s***@example.ca', 'f***@example.com'], raw='f***@example.com, s***@example.ca'.
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/notifications/test_notification_portal_page.py.
-3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""second@example.ca"", ""first@example.com""], ""raw"": ""first@example.com, second@example.ca""}
+3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""s***@example.ca"", ""f***@example.com""], ""raw"": ""f***@example.com, s***@example.ca""}
 4. Execute `test_recipient_extraction_handles_case_multiple_addresses_and_badges` exactly as defined in tests/unit/notifications/test_notification_portal_page.py:19.
 5. Evaluate the deterministic assertion(s): `NotificationPortalPage._extract_email_addresses(raw) == expected`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Recipient extraction handles case multiple addresses and badges.
-2. The outcome applies specifically to the recorded partition: {""expected"": [""second@example.ca"", ""first@example.com""], ""raw"": ""first@example.com, second@example.ca""}
+2. The outcome applies specifically to the recorded partition: {""expected"": [""s***@example.ca"", ""f***@example.com""], ""raw"": ""f***@example.com, s***@example.ca""}
 3. The authoritative deterministic expression(s) evaluate as encoded: `NotificationPortalPage._extract_email_addresses(raw) == expected`.
-4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[first@example.com, second@example.ca-expected2]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
+4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[f***@example.com, s***@example.ca-expected2]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
 "Objective: A user without Access Management permission sees no User & Access navigation.
 Preconditions: Open Role enforcement with the configured test data.
 Steps:
@@ -7350,13 +7350,13 @@ Steps:
 2. QG-I1175: A contract signed before its deadline is not shown as expired afterwards.
 3. Observe the resulting state.
 Expected: The behavior named in the scenario is observed and its assertions pass.","429386","QG-I1175: A contract signed before its deadline is not shown as expired afterwards","tests.e2e.contract","2026-12-21","passed","2026-12-21","","test_bug_regressions_contract","",""
-"Objective: Mailbox header matching requires an exact address (sign@docusign.net.evil.example-sign@docusign.net-False).
+"Objective: Mailbox header matching requires an exact address (s***@docusign.net.evil.example-s***@docusign.net-False).
 Preconditions: Unit fixture or synthetic page state is available; no live-system mutation is performed.
 Steps:
 1. Arrange the stated fixture or page state.
 2. Invoke the named page-object or validation contract.
 3. Verify the assertion result and diagnostic.
-Expected: The mailbox header matching requires an exact address (sign@docusign.net.evil.example-sign@docusign.net-false) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[sign@docusign.net.evil.example-sign@docusign.net-False]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
+Expected: The mailbox header matching requires an exact address (s***@docusign.net.evil.example-s***@docusign.net-false) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[s***@docusign.net.evil.example-s***@docusign.net-False]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
 "Objective: Modified canonical pdf is rejected.
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
@@ -7602,17 +7602,17 @@ Steps:
 2. User Management listing shows current access columns.
 3. Observe the resulting state.
 Expected: The expected records, controls, or page state are displayed.","3056","User Management listing shows current access columns","tests.e2e.admin","2026-12-21","passed","2026-12-21","TestUserManagementCurrentUI","test_user_management","",""
-"Objective: Notification action url is restricted to exact crm origin — data partition: expected=False, url='mailto:qa@example.com'.
+"Objective: Notification action url is restricted to exact crm origin — data partition: expected=False, url='mailto:q***@example.com'.
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/notifications/test_notification_portal_page.py.
-3. Apply the exact parameter partition recorded in Test Data: {""expected"": false, ""url"": ""mailto:qa@example.com""}
+3. Apply the exact parameter partition recorded in Test Data: {""expected"": false, ""url"": ""mailto:q***@example.com""}
 4. Execute `test_notification_action_url_is_restricted_to_exact_crm_origin` exactly as defined in tests/unit/notifications/test_notification_portal_page.py:132.
 5. Evaluate the deterministic assertion(s): `NotificationPortalPage._is_safe_action_url(url) is expected`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Notification action url is restricted to exact crm origin.
-2. The outcome applies specifically to the recorded partition: {""expected"": false, ""url"": ""mailto:qa@example.com""}
+2. The outcome applies specifically to the recorded partition: {""expected"": false, ""url"": ""mailto:q***@example.com""}
 3. The authoritative deterministic expression(s) evaluate as encoded: `NotificationPortalPage._is_safe_action_url(url) is expected`.
 4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_notification_action_url_is_restricted_to_exact_crm_origin[mailto-scheme-rejected]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
 "Objective: Invalid payment-count partitions cannot submit a rebuttal.
@@ -7642,19 +7642,19 @@ Expected: 1. Observable scenario outcome: Non multiple or non numeric revised am
 2. The outcome applies specifically to the recorded partition: {""amount"": 9999}
 3. The authoritative deterministic expression(s) evaluate as encoded: `pytest.raises(ValueError, match='numeric|finite|multiple of 500')`.
 4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_non_multiple_or_non_numeric_revised_amount_is_rejected[9999]","tests.unit.offers","2026-12-21","passed","2026-12-21","","test_offer_rules","",""
-"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['qa+crm@example.com'], raw='QA+CRM@Example.COMUnderwriter'.
+"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['q***@example.com'], raw='Q***@Example.COMUnderwriter'.
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/notifications/test_notification_portal_page.py.
-3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""qa+crm@example.com""], ""raw"": ""QA+CRM@Example.COMUnderwriter""}
+3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""q***@example.com""], ""raw"": ""Q***@Example.COMUnderwriter""}
 4. Execute `test_recipient_extraction_handles_case_multiple_addresses_and_badges` exactly as defined in tests/unit/notifications/test_notification_portal_page.py:19.
 5. Evaluate the deterministic assertion(s): `NotificationPortalPage._extract_email_addresses(raw) == expected`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Recipient extraction handles case multiple addresses and badges.
-2. The outcome applies specifically to the recorded partition: {""expected"": [""qa+crm@example.com""], ""raw"": ""QA+CRM@Example.COMUnderwriter""}
+2. The outcome applies specifically to the recorded partition: {""expected"": [""q***@example.com""], ""raw"": ""Q***@Example.COMUnderwriter""}
 3. The authoritative deterministic expression(s) evaluate as encoded: `NotificationPortalPage._extract_email_addresses(raw) == expected`.
-4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[QA+CRM@Example.COMUnderwriter-expected1]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
+4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[Q***@Example.COMUnderwriter-expected1]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
 "Objective: Undo Rejection from REJECTED_SUBMISSION restores the application and its flow continues.
 Preconditions: Open Undo rejection with the configured test data.
 Steps:
@@ -7743,19 +7743,19 @@ Steps:
 2. Inspect the fake Dev portal call.
 3. Verify producer event recipient body matcher and allowlist mode.
 Expected: The client requests APPLICATION_UNDERWRITER_ASSIGNED from CRM Backend through the Dev delivery method with an assignment matcher and explicit recipient.","0","test_crm_backend_email_trigger_uses_dev_delivery_contract[wait_for_underwriter_assigned_email]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_notification_portal_client_contract","",""
-"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['qa@example.com'], raw='Sales Rep qa@example.comSales Rep'.
+"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['q***@example.com'], raw='Sales Rep q***@example.comSales Rep'.
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/notifications/test_notification_portal_page.py.
-3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""qa@example.com""], ""raw"": ""Sales Rep qa@example.comSales Rep""}
+3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""q***@example.com""], ""raw"": ""Sales Rep q***@example.comSales Rep""}
 4. Execute `test_recipient_extraction_handles_case_multiple_addresses_and_badges` exactly as defined in tests/unit/notifications/test_notification_portal_page.py:19.
 5. Evaluate the deterministic assertion(s): `NotificationPortalPage._extract_email_addresses(raw) == expected`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Recipient extraction handles case multiple addresses and badges.
-2. The outcome applies specifically to the recorded partition: {""expected"": [""qa@example.com""], ""raw"": ""Sales Rep qa@example.comSales Rep""}
+2. The outcome applies specifically to the recorded partition: {""expected"": [""q***@example.com""], ""raw"": ""Sales Rep q***@example.comSales Rep""}
 3. The authoritative deterministic expression(s) evaluate as encoded: `NotificationPortalPage._extract_email_addresses(raw) == expected`.
-4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[Sales Rep qa@example.comSales Rep-expected3]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
+4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[Sales Rep q***@example.comSales Rep-expected3]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
 "Objective: Selecting a Grade shows its mapped Grade Interest: A.
 Preconditions: Open Calculator with the configured test data.
 Steps:
@@ -8658,18 +8658,18 @@ Steps:
 Expected: 1. Observable scenario outcome: Average monthly sales requires at least one month.
 2. The authoritative deterministic expression(s) evaluate as encoded: `pytest.raises(ValueError, match='At least one statement month')`.
 3. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_average_monthly_sales_requires_at_least_one_month","tests.unit.calculator","2026-12-21","passed","2026-12-21","","test_calculator_prd_oracle","",""
-"Objective: Admin cleanup refuses non automation owned targets — data partition: target=""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='Customer User', email='qa.customer@kesef.com')"".
+"Objective: Admin cleanup refuses non automation owned targets — data partition: target=""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='Customer User', email='q***@kesef.com')"".
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/admin/test_admin_cleanup.py.
-3. Apply the exact parameter partition recorded in Test Data: {""target"": ""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='Customer User', email='qa.customer@kesef.com')""}
+3. Apply the exact parameter partition recorded in Test Data: {""target"": ""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='Customer User', email='q***@kesef.com')""}
 4. Execute `test_admin_cleanup_refuses_non_automation_owned_targets` exactly as defined in tests/unit/admin/test_admin_cleanup.py:35.
 5. Evaluate the encoded observable UI/service checks: `assert_automation_owned_target`.
 6. Evaluate the deterministic assertion(s): `pytest.raises(AssertionError, match='Refusing to clean')`.
 7. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Admin cleanup refuses non automation owned targets.
-2. The outcome applies specifically to the recorded partition: {""target"": ""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='Customer User', email='qa.customer@kesef.com')""}
+2. The outcome applies specifically to the recorded partition: {""target"": ""AdminCleanupTarget(kind=<AdminResourceKind.USER: 'user'>, name='Customer User', email='q***@kesef.com')""}
 3. The encoded UI/service checks pass: Automation owned target.
 4. The authoritative deterministic expression(s) evaluate as encoded: `pytest.raises(AssertionError, match='Refusing to clean')`.
 5. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_admin_cleanup_refuses_non_automation_owned_targets[target4]","tests.unit.admin","2026-12-21","passed","2026-12-21","","test_admin_cleanup","",""
@@ -9873,13 +9873,13 @@ Steps:
 2. CRM, Calculator, Reports and Kesef reject requests without a valid token.
 3. Observe the resulting state.
 Expected: The invalid or unauthorized action is rejected and no unintended state change is made.","271","CRM, Calculator, Reports and Kesef reject requests without a valid token","tests.e2e.security","2026-12-21","passed","2026-12-21","","test_api_security","",""
-"Objective: Mailbox header matching requires an exact address (sign@docusign.net, other@example.test-other@example.test-True).
+"Objective: Mailbox header matching requires an exact address (s***@docusign.net, o***@example.test-o***@example.test-True).
 Preconditions: Unit fixture or synthetic page state is available; no live-system mutation is performed.
 Steps:
 1. Arrange the stated fixture or page state.
 2. Invoke the named page-object or validation contract.
 3. Verify the assertion result and diagnostic.
-Expected: The mailbox header matching requires an exact address (sign@docusign.net, other@example.test-other@example.test-true) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[sign@docusign.net, other@example.test-other@example.test-True]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
+Expected: The mailbox header matching requires an exact address (s***@docusign.net, o***@example.test-o***@example.test-true) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[s***@docusign.net, o***@example.test-o***@example.test-True]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
 "Objective: PRD 3: Overview entities are available as Master Data screens.
 Preconditions: Open Application deal rules with the configured test data.
 Steps:
@@ -10456,19 +10456,19 @@ Steps:
 2. Primary navigation opens the re.compile('^(Applications|Origination Pipeline)$') route and preserves its page identity.
 3. Observe the resulting state.
 Expected: Click each discovered nav link and verify route plus page content.","19515","Primary navigation opens the re.compile('^(Applications|Origination Pipeline)$') route and preserves its page identity","tests.e2e.auth","2026-12-21","passed","2026-12-21","TestLogin","test_login","",""
-"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['qa@example.com'], raw='QA@EXAMPLE.COM'.
+"Objective: Recipient extraction handles case multiple addresses and badges — data partition: expected=['q***@example.com'], raw='Q***@EXAMPLE.COM'.
 Preconditions: Repository dependencies are installed; execute in the deterministic lane with no deployed-service or customer-data dependency.
 Steps:
 1. Run the case in the repository deterministic lane with the deployed browser/service fixtures disabled.
 2. Import the production-support rule or page-object contract exercised by tests/unit/notifications/test_notification_portal_page.py.
-3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""qa@example.com""], ""raw"": ""QA@EXAMPLE.COM""}
+3. Apply the exact parameter partition recorded in Test Data: {""expected"": [""q***@example.com""], ""raw"": ""Q***@EXAMPLE.COM""}
 4. Execute `test_recipient_extraction_handles_case_multiple_addresses_and_badges` exactly as defined in tests/unit/notifications/test_notification_portal_page.py:19.
 5. Evaluate the deterministic assertion(s): `NotificationPortalPage._extract_email_addresses(raw) == expected`.
 6. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: Recipient extraction handles case multiple addresses and badges.
-2. The outcome applies specifically to the recorded partition: {""expected"": [""qa@example.com""], ""raw"": ""QA@EXAMPLE.COM""}
+2. The outcome applies specifically to the recorded partition: {""expected"": [""q***@example.com""], ""raw"": ""Q***@EXAMPLE.COM""}
 3. The authoritative deterministic expression(s) evaluate as encoded: `NotificationPortalPage._extract_email_addresses(raw) == expected`.
-4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[QA@EXAMPLE.COM-expected0]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
+4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_recipient_extraction_handles_case_multiple_addresses_and_badges[Q***@EXAMPLE.COM-expected0]","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_notification_portal_page","",""
 "Objective: Empty obligation collection has zero monthly debt.
 Preconditions: Configured test credentials and the fixture data defined by the test are available.
 Steps:
@@ -10561,11 +10561,11 @@ Steps:
 4. Invoke `monkeypatch.setenv` with the recorded partition and capture its return value or raised error.
 5. Invoke `monkeypatch.setattr` with the recorded partition and capture its return value or raised error.
 6. Evaluate the encoded observable UI/service checks: `assert_external_delivery_ready`.
-7. Evaluate the deterministic assertion(s): `pytest.raises(AssertionError, match='third-party@example.test')`.
+7. Evaluate the deterministic assertion(s): `pytest.raises(AssertionError, match='t***@example.test')`.
 8. Record any mismatch as a normal failure; do not skip, xfail, silently retry, or weaken the assertion.
 Expected: 1. Observable scenario outcome: External delivery gate rejects one unapproved address.
 2. The encoded UI/service checks pass: External delivery ready.
-3. The authoritative deterministic expression(s) evaluate as encoded: `pytest.raises(AssertionError, match='third-party@example.test')`.
+3. The authoritative deterministic expression(s) evaluate as encoded: `pytest.raises(AssertionError, match='t***@example.test')`.
 4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_external_delivery_gate_rejects_one_unapproved_address","tests.unit.notifications","2026-12-21","passed","2026-12-21","","test_external_delivery_guard","",""
 "Objective: QG-I2189: Out-of-range Negative Days and Potential Payment Declined get a clear error and are not saved.
 Preconditions: Open Bug regressions calculator with the configured test data.
@@ -10652,13 +10652,13 @@ Expected: 1. Observable scenario outcome: Grade interest outside published domai
 2. The outcome applies specifically to the recorded partition: {""interest"": 100.01}
 3. The authoritative deterministic expression(s) evaluate as encoded: `pytest.raises(ValueError, match='negative|exceed')`.
 4. No unintended record, state transition, notification, or cross-test data residue is produced.","0","test_grade_interest_outside_published_domain_is_rejected[100.01]","tests.unit.calculator","2026-12-21","passed","2026-12-21","","test_calculator_prd_oracle","",""
-"Objective: Mailbox header matching requires an exact address (SIGN@DOCUSIGN.NET-sign@docusign.net-True).
+"Objective: Mailbox header matching requires an exact address (S***@DOCUSIGN.NET-s***@docusign.net-True).
 Preconditions: Unit fixture or synthetic page state is available; no live-system mutation is performed.
 Steps:
 1. Arrange the stated fixture or page state.
 2. Invoke the named page-object or validation contract.
 3. Verify the assertion result and diagnostic.
-Expected: The mailbox header matching requires an exact address (sign@docusign.net-sign@docusign.net-true) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[SIGN@DOCUSIGN.NET-sign@docusign.net-True]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
+Expected: The mailbox header matching requires an exact address (s***@docusign.net-s***@docusign.net-true) assertion produces the expected pass or fail result.","0","test_mailbox_header_matching_requires_an_exact_address[S***@DOCUSIGN.NET-s***@docusign.net-True]","tests.unit.clients","2026-12-21","passed","2026-12-21","","test_gmail_client","",""
 "Objective: Required notification template is enabled.
 Preconditions: Open Notification Control Panel with the configured test data.
 Steps:
