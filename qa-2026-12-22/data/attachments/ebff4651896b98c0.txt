@@ -1,0 +1,30 @@
+Merchant Call Scheduled
+Dear Emma Lavoie,
+The merchant call for Bluewater Furniture Inc has been scheduled successfully.
+Please find the call details below.
+Merchant Call Details
+Application ID
+GPP-00000835
+Business
+Bluewater Furniture Inc
+Merchant
+Emma Lavoie
+Date
+25 December 2026
+Time
+10:00 AM
+Merchant Caller Representative
+Underwriter One
+Meeting Details
+Platform
+Google Meet
+Meeting ID
+uiq-abgv-kqb
+Join Meeting
+Copy Meeting Link ⧉
+Please join the meeting at the scheduled time.
+Best regards,
+Green Pointe Capital
+647-499-612
+i***@greenpointecapital.ca
+www.greenpointecapital.ca

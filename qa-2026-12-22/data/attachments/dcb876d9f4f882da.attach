@@ -1,0 +1,2 @@
+POST /calculator/api/v1/offer/lenders -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"e64e2d17-1d64-48a1-8f24-e90505e9a15a","name":"Stoneway Finance 9C0F","isDeleted":false,"outstandingAmount":null}}

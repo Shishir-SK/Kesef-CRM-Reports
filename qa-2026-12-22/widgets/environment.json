@@ -1,0 +1,1 @@
+[{"values":["QA"],"name":"Environment"},{"values":["https://kesefcrm.qa.codezyng.com"],"name":"Base.URL"},{"values":["qa-2026-12-22"],"name":"Run"},{"values":["Full suite excluding Reports CRM"],"name":"Scope"},{"values":["UW Fee label is now Underwriting Fee; Apps Report counts show without thousands separators"],"name":"UI.changes"}]

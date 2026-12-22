@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"cbd6f88c-ae90-4e60-aa92-8a2ab43f4cb2","name":"Summit Ridge Funding BCCE","isInternal":false,"deleted":false,"updatedAt":"12-21-2026 23:28:36","createdAt":"12-21-2026 23:28:36"}}

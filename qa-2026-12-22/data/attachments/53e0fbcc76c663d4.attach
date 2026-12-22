@@ -1,0 +1,21 @@
+{
+  "dealNo": "AD940131",
+  "applicationNumber": "GPP-00000938",
+  "business": "Lionsgate Heating & Cooling Ltd",
+  "merchant": {
+    "firstName": "Daniel",
+    "lastName": "Gagnon",
+    "email": "n***@mailzyng.com",
+    "phone": "4167931182",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2027-12-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": {
+    "eligible": false,
+    "totalAdvance": 28000.0,
+    "totalPaid": 2545.46,
+    "percentagePaid": 9.09
+  }
+}

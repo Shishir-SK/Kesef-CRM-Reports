@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/5c2d9264-0396-4f78-8049-4bcb504e57da from GPP-00001069
+BAD Business Name: application='Lucia Mercer Auto Repair Ltd' deal='Upland Electrical Inc'
+OK  DBA: application='Quarry Catering EDIT' deal='Quarry Catering EDIT'
+OK  Industry: application='Automobile Sales' deal='Automobile Sales'
+BAD Merchant Last Name: application='Ouellet' deal='Moreau'
+BAD Merchant Email: application='n***@mailzyng.com' deal='n***@mailzyng.com'
+BAD Owner Last Name: application='Ouellet' deal='Moreau'
+BAD Owner Email: application='n***@mailzyng.com' deal='n***@mailzyng.com'
+OK  Underwriter (id): application='931cc3f2-09f2-4aee-9522-b68ebd293190' deal='931cc3f2-09f2-4aee-9522-b68ebd293190'
+OK  Sales Rep / Broker (id): application='4594bbee-10c7-46ef-8c1c-37a00573201d' deal='4594bbee-10c7-46ef-8c1c-37a00573201d'
+OK  Brokerage (id): application='f9460f84-3180-421b-ad31-a5c51cc4537f' deal='f9460f84-3180-421b-ad31-a5c51cc4537f'

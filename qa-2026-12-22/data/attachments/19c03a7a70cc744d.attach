@@ -1,0 +1,15 @@
+Set offer at $1: net -99, Send Offer enabled=False
+Set offer at $2: net -98, Send Offer enabled=False
+Set offer at $50: net -51, Send Offer enabled=False
+Set offer at $150: net 49, Send Offer enabled=True
+Set offer at $200: net 98, Send Offer enabled=True
+Range offer at $1: net -99, Send Offer enabled=True
+   min payment shown $0, server 0.01
+Range offer at $2: net -98, Send Offer enabled=True
+   min payment shown $0, server 0.03
+Range offer at $50: net -51, Send Offer enabled=True
+   min payment shown $1, server 0.65
+Range offer at $150: net 49, Send Offer enabled=True
+   min payment shown $2, server 1.96
+Range offer at $200: net 98, Send Offer enabled=True
+   min payment shown $3, server 2.62

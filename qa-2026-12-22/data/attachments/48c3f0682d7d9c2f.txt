@@ -1,0 +1,2 @@
+Primary owner: Ava Rossi <n***@mailzyng.com>
+Merchant Details: {'Merchant Name': 'Ava Rossi', 'Merchant Email': 'n***@mailzyng.com'}

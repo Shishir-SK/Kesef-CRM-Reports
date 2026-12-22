@@ -1,0 +1,5 @@
+1 OFFER_MADE 19950.0: PAD Fee 100.0, UW Fee 997.5, PPSA Fee 150.0, Courier Fee 25.0, Lien Search Fee 265.34
+2 REBUTTAL_REQUEST 25000.0: 
+3 COUNTER_OFFER_MADE 18000.0: PAD Fee 125.0, UW Fee 900.0, PPSA Fee 175.0, Lien Search Fee 239.4, Registration Fee 95.0
+4 OFFER_ACCEPTED 17000.0: PAD Fee 125.0, UW Fee 850.0, PPSA Fee 175.0, Lien Search Fee 226.1, Registration Fee 95.0
+5 EPD_SCHEDULE_CONFIGURED 17000.0: PAD Fee 125.0, UW Fee 900.0, PPSA Fee 175.0, Lien Search Fee 239.4, Registration Fee 95.0
