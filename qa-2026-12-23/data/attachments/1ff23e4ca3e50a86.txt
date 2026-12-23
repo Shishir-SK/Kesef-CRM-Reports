@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/086275d5-f72f-4ff8-9951-43d36e1fcac3 from GPP-00001142
+BAD Business Name: application='Lindqvist & Delacroix Brewing Inc' deal='Glenmore Roofing Inc'
+OK  DBA: application='Laurentian Hair Studio EDIT' deal='Laurentian Hair Studio EDIT'
+OK  Industry: application='Automobile Sales' deal='Automobile Sales'
+BAD Merchant Last Name: application='Delacroix' deal='Sinclair'
+BAD Merchant Email: application='n***@mailzyng.com' deal='n***@mailzyng.com'
+BAD Owner Last Name: application='Delacroix' deal='Sinclair'
+BAD Owner Email: application='n***@mailzyng.com' deal='n***@mailzyng.com'
+OK  Underwriter (id): application='3d590f7f-29e7-47bf-97e5-bbd074deab4e' deal='3d590f7f-29e7-47bf-97e5-bbd074deab4e'
+OK  Sales Rep / Broker (id): application='4594bbee-10c7-46ef-8c1c-37a00573201d' deal='4594bbee-10c7-46ef-8c1c-37a00573201d'
+OK  Brokerage (id): application='f9460f84-3180-421b-ad31-a5c51cc4537f' deal='f9460f84-3180-421b-ad31-a5c51cc4537f'

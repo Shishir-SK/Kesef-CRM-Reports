@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"49428915-2597-45d6-90b0-3c843dbc2dce","name":"Bayview Capital D8BE","isInternal":false,"deleted":false,"updatedAt":"12-23-2026 01:08:04","createdAt":"12-23-2026 01:08:04"}}

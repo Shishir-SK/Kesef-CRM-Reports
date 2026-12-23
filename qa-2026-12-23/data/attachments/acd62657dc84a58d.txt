@@ -1,0 +1,2 @@
+Primary owner: Nora Okafor <n***@mailzyng.com>
+Merchant Details: {'Merchant Name': 'Nora Okafor', 'Merchant Email': 'n***@mailzyng.com'}

@@ -1,0 +1,2 @@
+POST /calculator/api/v1/offer/lenders -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"3475718a-4a4c-4631-9a00-1c122ba7b439","name":"Bayview Finance D597","isDeleted":false,"outstandingAmount":null}}

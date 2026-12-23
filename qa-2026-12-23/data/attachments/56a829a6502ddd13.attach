@@ -1,0 +1,2 @@
+POST /calculator/api/v1/offer/lenders -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"24df858c-acb7-4c43-a881-4f8acab97fb5","name":"Harbourline Capital 86D4","isDeleted":false,"outstandingAmount":null}}
