@@ -1,0 +1,31 @@
+COUNTER_OFFER_EMAIL
+https://kesefcrm.qa.codezyng.com/public/offer-review?offerId=fb50f248-8589-49bf-9f68-dfcd0c36e42f&token=86wdWTQp73z2zKN_Luy_z0C4N8H1ZYdZrad_MNgLucU&sourceType=COUNTER_OFFER&sourceId=41ceb64d-b4eb-408c-b367-fb2aa4d9ae19
+
+Kesef
+96
+block below is progressive
+enhancement only. Content building blocks are documented in docs/email-shell-dark.md.
+Slots: the content placeholder and the footer placeholder (HTML comments) further down. -->
+html, body { margin:0 !important; padding:0 !important; background-color:#0b0c0f !important; }
+img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }
+table { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+a { color:#89a78a; }
+@media only screen and (max-width: 600px) {
+.em-container { width:100% !important; max-width:100% !important; }
+.em-outer-pad { padding:16px 12px !important; }
+.em-pad { padding-left:20px !important; padding-right:20px !important; }
+.em-label { width:40% !important; word-break:break-word; overflow-wrap:anywhere; }
+.em-value { word-break:break-word; overflow-wrap:anywhere; }
+}
+New Counter Offer
+Hi,
+Please review the counter offer below for Lindqvist & Gauthier Electrical Enterprises Inc.
+This is a soft offer and is subject to final approval.
+Click on the button to view the offer
+View Offer
+Thank you.
+Best regards,
+Green Pointe Capital
+647-499-612
+i***@greenpointecapital.ca
+www.greenpointecapital.ca

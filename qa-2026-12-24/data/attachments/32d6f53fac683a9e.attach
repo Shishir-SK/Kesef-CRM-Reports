@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"7cc74951-3042-4bfb-be6a-9d818c778e6f","name":"Northgate Capital 2531","isInternal":false,"deleted":false,"updatedAt":"12-23-2026 23:18:04","createdAt":"12-23-2026 23:18:04"}}

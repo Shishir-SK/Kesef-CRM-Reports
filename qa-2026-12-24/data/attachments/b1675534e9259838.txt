@@ -1,0 +1,22 @@
+Merchant Call Skipped
+Dear QA Rename Grace Gibson,
+The merchant call for Meadowvale Heating & Cooling Enterprises Inc (application GPP-00001159) has been skipped, so the application moves on without it.
+Please find the details below.
+Merchant Call Details
+Application ID
+GPP-00001159
+Business
+Meadowvale Heating & Cooling Enterprises Inc
+Merchant
+Owen Tremblay
+Scheduled Call
+Not scheduled
+Merchant Caller Representative
+Not assigned
+View Application
+No further action is needed for this call.
+Best regards,
+Green Pointe Capital
+647-499-612
+i***@greenpointecapital.ca
+www.greenpointecapital.ca

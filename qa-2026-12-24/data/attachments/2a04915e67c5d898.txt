@@ -1,0 +1,2 @@
+Primary owner: Nora Bennett <n***@mailzyng.com>
+Merchant Details: {'Merchant Name': 'Nora Bennett', 'Merchant Email': 'n***@mailzyng.com'}

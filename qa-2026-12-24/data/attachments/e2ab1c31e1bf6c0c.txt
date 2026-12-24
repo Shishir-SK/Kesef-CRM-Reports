@@ -1,0 +1,12 @@
+{
+  "businessId": "282c0482-25eb-4805-ab57-041258a4f498",
+  "application": {
+    "applicationType": "NEW",
+    "businessStatus": "NEW_APPLICATION",
+    "saveAsDraft": true,
+    "salesRepId": "fa15994b-7c50-462d-816c-7e27db985db4",
+    "brokerageId": "764a85fc-354c-444d-b76a-2e9aa81ee6ae",
+    "isoManagerId": "203e6176-c6e3-4af6-ac06-3e8df2d7a455",
+    "confirmedDuplicateApplicationIds": []
+  }
+}

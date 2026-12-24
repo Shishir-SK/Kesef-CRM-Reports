@@ -1,0 +1,8 @@
+Grade options: ['A++', 'A+', 'A', 'B+', 'B', 'C', 'D']
+A++ -> '40-50' (expected '40-50')
+A+ -> '30-40' (expected '30-40')
+A -> '25-30' (expected '25-30')
+B+ -> '20-25' (expected '20-25')
+B -> '15-20' (expected '15-20')
+C -> '10-15' (expected '10-15')
+D -> 'Under 10' (expected 'Under 10')

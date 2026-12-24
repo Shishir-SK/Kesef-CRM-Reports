@@ -1,0 +1,153 @@
+Add Application
+Cancel
+Save & Analyze
+
+1 Existing Record Found
+
+This business already has records in the CRM. Review them to check their status before creating a new application.
+
+View Duplicates
+
+Application Type
+
+New
+
+Top-Up
+
+Renewal
+
+Business
+*
+
+Business Information
+
+DBA
+Pinecrest Coffee Roasters
+Province
+Quebec
+Merchant
+*
+
+Lucas Silva
+
+ 
+Lucas Silva
+Sales Rep
+*
+
+Shishir Sktwo
+
+ 
+SalesRep BCCDBEDHAIGFBEJI
+SalesRep BCCDBCECBGHJFJHG
+SalesRep BCCDBCBACECEGHHA
+SalesRep BCCDBADDCEJDEHGJ
+SalesRep BCCCBDBGEABJGEIJ
+SalesRep BCBHBAAIDHEAGIDE
+new sales
+Sales4
+Sales3
+Sales2
+sales1
+SalesRep BCBABAEHFJEEGHCB
+krishna TEst 1
+Krishna TEst
+Sample test
+New
+SalesRep BBCHBAAAFECGFEJCH
+SalesRep BBCEBAEGFHAIHJFI
+SalesRep BBCABAEGAIHAECFB
+SalesRep BBCABAAFCGHDIGEF
+SalesRep BBBJBGFIDGEBBBEI
+SalesRep BBBIBHCJEEEFBBFF
+SalesRep BBBIAHFFBBEDGFAA
+Shishir Sktwo
+SalesRep BBBBBGDGBIGIBFEC
+Sai Desai
+Direct
+Mikael I
+Pira G
+Hannah E
+Zanko A
+Jerome J
+Abbeshan S
+Avigail S
+Joseph
+Sean S
+Noah C
+Josh S
+Jay U
+Neil Y
+Nathan R
+Ariel C
+Veronica K
+Stan G
+Alex B
+
+Sales Rep Information
+
+Brokerage
+Fargo Funding
+Sales Rep Email
+s***@codezyng.com
+Status
+*
+
+New Application
+
+ 
+New Application
+Rejected - Active Client
+Rejected - Exclusivity
+Rejected - Submission
+
+Use checkboxes to move documents between categories and the dropdown to choose which documents to analyze.
+
+Loan Application
+
+Click to upload
+or drag and drop
+
+PDF (max. 10MB)
+
+Select All
+
+0/1 Selected
+
+PDF
+
+loan-application.pdf
+Analyze
+
+Bank Statements
+
+Click to upload
+or drag and drop
+
+PDF (max. 10MB)
+
+Select All
+
+0/3 Selected
+
+PDF
+
+bank-statement-2026-05.pdf
+Analyze
+
+PDF
+
+bank-statement-2026-06.pdf
+Analyze
+
+PDF
+
+bank-statement-2026-07.pdf
+Analyze
+
+Other Documents
+
+Click to upload
+or drag and drop
+
+PDF (max. 10MB)
