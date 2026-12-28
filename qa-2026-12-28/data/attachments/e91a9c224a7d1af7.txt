@@ -1,0 +1,2 @@
+Primary owner: Logan Gauthier <n***@mailzyng.com>
+Merchant Details: {'Merchant Name': 'Logan Gauthier', 'Merchant Email': 'n***@mailzyng.com'}

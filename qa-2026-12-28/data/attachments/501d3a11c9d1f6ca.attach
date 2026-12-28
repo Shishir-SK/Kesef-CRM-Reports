@@ -1,0 +1,2 @@
+POST /calculator/api/v1/offer/lenders -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"82001e99-9e9d-41ac-9555-626efb625d37","name":"Bayview Merchant Capital AFAF","isDeleted":false,"outstandingAmount":null}}
