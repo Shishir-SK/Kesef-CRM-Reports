@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"b1c970b0-d82b-4df3-93bf-99c4768bc8d8","name":"Harbourline Finance 66A0","isInternal":false,"deleted":false,"updatedAt":"12-29-2026 00:18:18","createdAt":"12-29-2026 00:18:18"}}

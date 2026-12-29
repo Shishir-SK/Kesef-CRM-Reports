@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"d7d05cd4-582b-4c10-a57b-e122446866fc","name":"Stoneway Merchant Capital 5396","isInternal":false,"deleted":false,"updatedAt":"12-28-2026 23:12:21","createdAt":"12-28-2026 23:12:21"}}

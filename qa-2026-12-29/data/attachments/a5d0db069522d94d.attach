@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"130c03be-9f4c-4204-83aa-d4da714ab86a","name":"Bayview Funding 4E67","isInternal":false,"deleted":false,"updatedAt":"12-29-2026 00:17:16","createdAt":"12-29-2026 00:17:16"}}
