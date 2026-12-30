@@ -1,0 +1,21 @@
+{
+  "dealNo": "DA652205",
+  "applicationNumber": "GPP-00001287",
+  "business": "Lionsgate Machining Enterprises Inc",
+  "merchant": {
+    "firstName": "Owen",
+    "lastName": "Sato",
+    "email": "n***@mailzyng.com",
+    "phone": "4167856944",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2027-12-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": {
+    "eligible": false,
+    "totalAdvance": 28000.0,
+    "totalPaid": 0.0,
+    "percentagePaid": 0.0
+  }
+}

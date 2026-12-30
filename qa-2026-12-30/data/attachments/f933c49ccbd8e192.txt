@@ -1,0 +1,2 @@
+Primary owner: Emma Ouellet <n***@mailzyng.com>
+Merchant Details: {'Merchant Name': 'Emma Ouellet', 'Merchant Email': 'n***@mailzyng.com'}

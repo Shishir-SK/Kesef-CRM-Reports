@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"b4ffae69-7b37-4f1c-b4f7-358b71a1f186","name":"Bayview Merchant Capital F486","isInternal":false,"deleted":false,"updatedAt":"12-29-2026 23:11:31","createdAt":"12-29-2026 23:11:31"}}
