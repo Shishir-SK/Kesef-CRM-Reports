@@ -1,0 +1,1 @@
+500 /calculator/api/v1/public/offer-review/28af1d69-ee03-4fbc-a921-eb2a5a0c7d6b/revision-accept {"resultInfo":{"codeId":"000004","code":"REQ_FIELD_VALIDATION_ERROR","message":"Buyout amount must be greater than zero","status":"F"},"error":"No needs-approval revision pending acceptance for offer 28af1d69-ee03-4fbc-a921-eb2a5a0c7d6b"}

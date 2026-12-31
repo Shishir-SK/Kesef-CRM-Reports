@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"f7e2e713-c5d0-4d4e-a827-70d44c5e899c","name":"Maplecrest Merchant Capital 3E0C","isInternal":false,"deleted":false,"updatedAt":"12-31-2026 00:31:22","createdAt":"12-31-2026 00:31:22"}}

@@ -1,0 +1,2 @@
+POST /calculator/api/v1/offer/lenders -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"549d67f7-b632-4661-b63d-cfcc7e89ebae","name":"Maplecrest Merchant Capital 3E0C","isDeleted":false,"outstandingAmount":null}}

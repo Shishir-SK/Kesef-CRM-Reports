@@ -1,0 +1,16 @@
+{
+  "dealNo": "NP87655",
+  "applicationNumber": "GPP-00000576",
+  "business": "legalbusname2",
+  "merchant": {
+    "firstName": "Aisha",
+    "lastName": "Delacroix",
+    "email": "n***@mailzyng.com",
+    "phone": "4160618438",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2028-01-01",
+    "dob": "2008-12-01"
+  },
+  "topUpEligibility": null
+}
