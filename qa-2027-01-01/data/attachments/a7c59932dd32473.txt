@@ -1,0 +1,6 @@
+GPP-00002145: listing '05d', overview '05d' (API remainingExclusivityDays=5, effectiveDeadline=2027-01-08, reason=ACTIVE_WINDOW)
+GPP-00002144: listing '05d', overview '05d' (API remainingExclusivityDays=5, effectiveDeadline=2027-01-08, reason=ACTIVE_WINDOW)
+GPP-00002143: listing '05d', overview '05d' (API remainingExclusivityDays=5, effectiveDeadline=2027-01-08, reason=ACTIVE_WINDOW)
+GPP-00002128: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=REJECTED_STATUS)
+GPP-00002118: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=NO_WINDOW)
+GPP-00002117: listing '-', overview '-' (API remainingExclusivityDays=None, effectiveDeadline=None, reason=NO_WINDOW)

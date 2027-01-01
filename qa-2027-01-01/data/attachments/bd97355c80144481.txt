@@ -1,0 +1,2 @@
+Primary owner: Tariq Kaur <n***@mailzyng.com>
+Merchant Details: {'Merchant Name': 'Tariq Kaur', 'Merchant Email': 'n***@mailzyng.com'}

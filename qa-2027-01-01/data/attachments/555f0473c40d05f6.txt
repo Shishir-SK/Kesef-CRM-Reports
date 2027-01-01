@@ -1,0 +1,1 @@
+{"offerId":"debc5f68-3d1f-4b7f-b063-688b2b23fa25","type":"RANGE","source":"LENDPATHWAY","expiresOn":"2027-01-08"}

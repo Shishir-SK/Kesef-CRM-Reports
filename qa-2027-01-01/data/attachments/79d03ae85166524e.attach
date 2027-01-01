@@ -1,0 +1,3 @@
+sliders=[Decimal('2527'), Decimal('36387')]
+blocks={'Min Offer Amount': {'Gross Funding': Decimal('2527'), 'PAD Fee': Decimal('-100'), 'Underwriting Fee': Decimal('-126'), 'Buyout (Harbourline Finance 425E)': Decimal('-500'), 'Net Funding': Decimal('1801')}, 'Max Offer Amount': {'Gross Funding': Decimal('36387'), 'PAD Fee': Decimal('-100'), 'Underwriting Fee': Decimal('-1819'), 'Buyout (Harbourline Finance 425E)': Decimal('-500'), 'Net Funding': Decimal('33968')}}
+payments={'Min Payment Amount': '$33', 'Max Payment Amount': '$476'}

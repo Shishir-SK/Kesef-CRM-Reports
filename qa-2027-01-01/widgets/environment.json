@@ -1,0 +1,1 @@
+[{"values":["QA"],"name":"Environment"},{"values":["https://kesefcrm.qa.codezyng.com"],"name":"Base.URL"},{"values":["qa-2027-01-01"],"name":"Run"},{"values":["0101a + 3 rerun rounds"],"name":"Run.Tag"},{"values":["Full suite without Reports CRM and without the new calculator tests"],"name":"Scope"}]

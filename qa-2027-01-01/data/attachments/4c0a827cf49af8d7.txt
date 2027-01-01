@@ -1,0 +1,104 @@
+Dec 30, 2026 | 12:01 AM
+
+Approved Amount
+
+$18,000
+
+Counter Offer
+
+Offer Amount
+
+$10,000 - $18,000
+
+Net Funding
+
+$8,972 - $16,465.6
+
+Payback Amount
+
+$25,920
+
+Payment Amount
+
+$130.91 - $235.64 Daily
+
+Term
+
+110 Business Days
+
+Funding Position
+
+1st Position
+
+Buy Rate
+
+1.36
+
+Sell Rate
+
+1.44
+
+Funding Summary
+
+Min Offer Amount
+
+Gross Funding
+
+$10,000
+
+PAD Fee
+
+- $125
+
+Underwriting Fee
+
+- $500
+
+PPSA Fee
+
+- $175
+
+Lien Search Fee
+
+- $133
+
+Registration Fee
+
+- $95
+
+Net Funding
+
+$8,972
+
+Max Offer Amount
+
+Gross Funding
+
+$18,000
+
+PAD Fee
+
+- $125
+
+Underwriting Fee
+
+- $900
+
+PPSA Fee
+
+- $175
+
+Lien Search Fee
+
+- $239.4
+
+Registration Fee
+
+- $95
+
+Net Funding
+
+$16,465.6
+
+Underwriting details
+Show Less

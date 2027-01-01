@@ -1,0 +1,3 @@
+sliders=[Decimal('150'), Decimal('20000')]
+blocks={'Min Offer Amount': {'Gross Funding': Decimal('150'), 'PAD Fee': Decimal('-100'), 'Underwriting Fee': Decimal('-2'), 'Net Funding': Decimal('49')}, 'Max Offer Amount': {'Gross Funding': Decimal('20000'), 'PAD Fee': Decimal('-100'), 'Underwriting Fee': Decimal('-200'), 'Net Funding': Decimal('19700')}}
+payments={'Min Payment Amount': '$2', 'Max Payment Amount': '$262'}

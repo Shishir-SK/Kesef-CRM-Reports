@@ -1,0 +1,21 @@
+{
+  "dealNo": "DKCD105",
+  "applicationNumber": "GPP-00002118",
+  "business": "Orchard Kitchen Supply Ltd",
+  "merchant": {
+    "firstName": "Nora",
+    "lastName": "Fraser",
+    "email": "n***@mailzyng.com",
+    "phone": "4166697392",
+    "idType": "DRIVING_LICENSE",
+    "idNumber": "D0000001",
+    "idExpiryDate": "2028-01-01",
+    "dob": "2009-01-01"
+  },
+  "topUpEligibility": {
+    "eligible": false,
+    "totalAdvance": 27200.0,
+    "totalPaid": 3000.0,
+    "percentagePaid": 11.03
+  }
+}

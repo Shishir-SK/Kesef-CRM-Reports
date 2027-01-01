@@ -1,0 +1,2 @@
+POST https://api-kesef-crm-qa.codezyng.com/kesef/api/v1/lender/new -> HTTP 200
+{"resultInfo":{"codeId":"000001","code":"SUCCESS","message":"Success","status":"S"},"data":{"id":"010d9992-1c7f-40bc-9dee-8a8ea31a5e1b","name":"Summit Ridge Finance 63CB","isInternal":false,"deleted":false,"updatedAt":"01-01-2027 02:04:50","createdAt":"01-01-2027 02:04:50"}}

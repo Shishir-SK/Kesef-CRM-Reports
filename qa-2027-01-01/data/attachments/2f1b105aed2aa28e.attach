@@ -1,0 +1,2 @@
+GP-00029: ('OFFER', 'OFFER_ACCEPTED') -> ('OFFER', 'REJECTED_OFFER') -> undo -> ('OFFER', 'OFFER_ACCEPTED')
+Undo dialog: back to 'New File'

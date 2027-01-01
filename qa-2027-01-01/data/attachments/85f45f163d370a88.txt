@@ -1,0 +1,11 @@
+Deal https://kesefcrm.qa.codezyng.com/deals/864bf13f-8ff6-47cf-9019-52a34f62ef3c from GPP-00002215
+BAD Business Name: application='Tariq Chen Printing Inc' deal='Riverside Upholstery Enterprises Inc'
+BAD DBA: application='Aspen Machining EDIT' deal='Millbrook Heating & Cooling'
+BAD Industry: application='Automobile Sales' deal='Automobile'
+BAD Merchant Last Name: application='Holloway' deal='Okafor'
+BAD Merchant Email: application='n***@mailzyng.com' deal='n***@mailzyng.com'
+BAD Owner Last Name: application='Holloway' deal='Okafor'
+BAD Owner Email: application='n***@mailzyng.com' deal='n***@mailzyng.com'
+OK  Underwriter (id): application='931cc3f2-09f2-4aee-9522-b68ebd293190' deal='931cc3f2-09f2-4aee-9522-b68ebd293190'
+OK  Sales Rep / Broker (id): application='4594bbee-10c7-46ef-8c1c-37a00573201d' deal='4594bbee-10c7-46ef-8c1c-37a00573201d'
+OK  Brokerage (id): application='f9460f84-3180-421b-ad31-a5c51cc4537f' deal='f9460f84-3180-421b-ad31-a5c51cc4537f'
